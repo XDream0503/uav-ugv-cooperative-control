@@ -1,0 +1,1978 @@
+{
+  "format_version": 1,
+  "core_id": 0,
+  "flash_version": 42,
+  "blob_bytes": 648,
+  "flash_magic": "0x4D314B30",
+  "crc_offset": 644,
+  "parameters": [
+    {
+      "id": 1,
+      "name": "vision.targetCenterX",
+      "type": "f32",
+      "unit": "",
+      "offset": 12,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_TARGET_CENTER_X",
+        "literal_type": "i32"
+      }
+    },
+    {
+      "id": 2,
+      "name": "vision.targetCenterY",
+      "type": "f32",
+      "unit": "",
+      "offset": 16,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_TARGET_CENTER_Y",
+        "literal_type": "i32"
+      }
+    },
+    {
+      "id": 3,
+      "name": "vision.targetAngleRad",
+      "type": "f32",
+      "unit": "",
+      "offset": 20,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_TARGET_ANGLE_RAD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 4,
+      "name": "vision.errXSign",
+      "type": "f32",
+      "unit": "",
+      "offset": 24,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_ERR_X_SIGN",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 5,
+      "name": "vision.errYSign",
+      "type": "f32",
+      "unit": "",
+      "offset": 28,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_ERR_Y_SIGN",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 6,
+      "name": "vision.yawErrSign",
+      "type": "f32",
+      "unit": "",
+      "offset": 32,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_YAW_ERR_SIGN",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 7,
+      "name": "vision.deadzoneEnterPct",
+      "type": "f32",
+      "unit": "",
+      "offset": 36,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_DEADZONE_ENTER_PCT_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 8,
+      "name": "vision.deadzoneExitPct",
+      "type": "f32",
+      "unit": "",
+      "offset": 40,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_DEADZONE_EXIT_PCT_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 9,
+      "name": "vision.lostFreezeMs",
+      "type": "f32",
+      "unit": "",
+      "offset": 44,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_LOST_FREEZE_MS_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 10,
+      "name": "vision.lostExtrapDiameterPx",
+      "type": "f32",
+      "unit": "",
+      "offset": 48,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_LOST_EXTRAP_DIAMETER_PX_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 11,
+      "name": "cannyLow",
+      "type": "f32",
+      "unit": "",
+      "offset": 52,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_CANNY_LOW_DEFAULT",
+        "literal_type": "u32"
+      }
+    },
+    {
+      "id": 12,
+      "name": "cannyHigh",
+      "type": "f32",
+      "unit": "",
+      "offset": 56,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_CANNY_HIGH_DEFAULT",
+        "literal_type": "u32"
+      }
+    },
+    {
+      "id": 13,
+      "name": "exposure",
+      "type": "f32",
+      "unit": "",
+      "offset": 60,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_EXPOSURE_DEFAULT",
+        "literal_type": "u32"
+      }
+    },
+    {
+      "id": 14,
+      "name": "detectMode",
+      "type": "f32",
+      "unit": "",
+      "offset": 64,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_DETECT_MODE_DEFAULT",
+        "literal_type": "u32"
+      }
+    },
+    {
+      "id": 15,
+      "name": "binaryLow",
+      "type": "f32",
+      "unit": "",
+      "offset": 68,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_BINARYCC_LOW_DEFAULT",
+        "literal_type": "u32"
+      }
+    },
+    {
+      "id": 16,
+      "name": "binaryHigh",
+      "type": "f32",
+      "unit": "",
+      "offset": 72,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_BINARYCC_HIGH_DEFAULT",
+        "literal_type": "u32"
+      }
+    },
+    {
+      "id": 17,
+      "name": "binaryAreaMin",
+      "type": "f32",
+      "unit": "",
+      "offset": 76,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_BINARYCC_AREA_MIN_DEFAULT",
+        "literal_type": "u32"
+      }
+    },
+    {
+      "id": 18,
+      "name": "binaryAreaMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 80,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_BINARYCC_AREA_MAX_DEFAULT",
+        "literal_type": "u32"
+      }
+    },
+    {
+      "id": 19,
+      "name": "binaryBrightnessMin",
+      "type": "f32",
+      "unit": "",
+      "offset": 84,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_BINARYCC_BRIGHT_MIN_DEFAULT",
+        "literal_type": "u32"
+      }
+    },
+    {
+      "id": 20,
+      "name": "binaryEccMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 88,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_BINARYCC_ECC_MAX_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 21,
+      "name": "binaryFillMin",
+      "type": "f32",
+      "unit": "",
+      "offset": 92,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_BINARYCC_FILL_MIN_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 22,
+      "name": "binaryHuMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 96,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_BINARYCC_HU_MAX_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 23,
+      "name": "binaryOrientBrightMin",
+      "type": "f32",
+      "unit": "",
+      "offset": 100,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_BINARYCC_ORI_BRIGHT_MIN_DEFAULT",
+        "literal_type": "u32"
+      }
+    },
+    {
+      "id": 24,
+      "name": "binaryOrientBorderMargin",
+      "type": "f32",
+      "unit": "",
+      "offset": 104,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_BINARYCC_ORI_BORDER_MARGIN_DEFAULT",
+        "literal_type": "u32"
+      }
+    },
+    {
+      "id": 25,
+      "name": "binaryOrientConfidenceMin",
+      "type": "f32",
+      "unit": "",
+      "offset": 108,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_BINARYCC_ORI_CONF_MIN_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 26,
+      "name": "binaryOrientHoldFrames",
+      "type": "f32",
+      "unit": "",
+      "offset": 112,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configVision.h",
+        "macro": "VISION_BINARYCC_ORI_HOLD_FRAMES_DEFAULT",
+        "literal_type": "u32"
+      }
+    },
+    {
+      "id": 27,
+      "name": "orientJumpMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 116,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/vision/openMorph_config.h",
+        "macro": "OM_ORIENTATION_JUMP_MAX",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 28,
+      "name": "orientRecover",
+      "type": "f32",
+      "unit": "",
+      "offset": 120,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/vision/openMorph_config.h",
+        "macro": "OM_ORIENTATION_RECOVER_RAD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 29,
+      "name": "orientConfirmFrames",
+      "type": "f32",
+      "unit": "",
+      "offset": 124,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/vision/openMorph_config.h",
+        "macro": "OM_ORIENTATION_CONFIRM_FRAMES",
+        "literal_type": "u32"
+      }
+    },
+    {
+      "id": 30,
+      "name": "contourSizeMin",
+      "type": "f32",
+      "unit": "",
+      "offset": 128,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/vision/image.h",
+        "macro": "VISION_CONTOUR_SIZE_MIN_DEFAULT",
+        "literal_type": "u32"
+      }
+    },
+    {
+      "id": 31,
+      "name": "contourSizeMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 132,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/vision/image.h",
+        "macro": "VISION_CONTOUR_SIZE_MAX_DEFAULT",
+        "literal_type": "u32"
+      }
+    },
+    {
+      "id": 32,
+      "name": "contourHuLost",
+      "type": "f32",
+      "unit": "",
+      "offset": 136,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/vision/image.h",
+        "macro": "VISION_CONTOUR_HU_LOST_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 33,
+      "name": "contourBrightnessMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 140,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/vision/image.h",
+        "macro": "VISION_CONTOUR_BRIGHTNESS_MAX_DEF",
+        "literal_type": "u32"
+      }
+    },
+    {
+      "id": 34,
+      "name": "legacyCalibValid",
+      "type": "u32",
+      "unit": "",
+      "offset": 144,
+      "record_class": "calibration"
+    },
+    {
+      "id": 35,
+      "name": "legacyCalibHu[0]",
+      "type": "f32",
+      "unit": "",
+      "offset": 148,
+      "record_class": "calibration"
+    },
+    {
+      "id": 36,
+      "name": "legacyCalibHu[1]",
+      "type": "f32",
+      "unit": "",
+      "offset": 152,
+      "record_class": "calibration"
+    },
+    {
+      "id": 37,
+      "name": "legacyCalibHu[2]",
+      "type": "f32",
+      "unit": "",
+      "offset": 156,
+      "record_class": "calibration"
+    },
+    {
+      "id": 38,
+      "name": "legacyCalibHu[3]",
+      "type": "f32",
+      "unit": "",
+      "offset": 160,
+      "record_class": "calibration"
+    },
+    {
+      "id": 39,
+      "name": "legacyCalibHu[4]",
+      "type": "f32",
+      "unit": "",
+      "offset": 164,
+      "record_class": "calibration"
+    },
+    {
+      "id": 40,
+      "name": "legacyCalibHu[5]",
+      "type": "f32",
+      "unit": "",
+      "offset": 168,
+      "record_class": "calibration"
+    },
+    {
+      "id": 41,
+      "name": "legacyCalibHu[6]",
+      "type": "f32",
+      "unit": "",
+      "offset": 172,
+      "record_class": "calibration"
+    },
+    {
+      "id": 42,
+      "name": "legacyCalibSizeMin",
+      "type": "f32",
+      "unit": "",
+      "offset": 176,
+      "record_class": "calibration"
+    },
+    {
+      "id": 43,
+      "name": "legacyCalibSizeMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 180,
+      "record_class": "calibration"
+    },
+    {
+      "id": 44,
+      "name": "binaryCalibValid",
+      "type": "u32",
+      "unit": "",
+      "offset": 184,
+      "record_class": "calibration"
+    },
+    {
+      "id": 45,
+      "name": "binaryCalibHu[0]",
+      "type": "f32",
+      "unit": "",
+      "offset": 188,
+      "record_class": "calibration"
+    },
+    {
+      "id": 46,
+      "name": "binaryCalibHu[1]",
+      "type": "f32",
+      "unit": "",
+      "offset": 192,
+      "record_class": "calibration"
+    },
+    {
+      "id": 47,
+      "name": "binaryCalibHu[2]",
+      "type": "f32",
+      "unit": "",
+      "offset": 196,
+      "record_class": "calibration"
+    },
+    {
+      "id": 48,
+      "name": "binaryCalibHu[3]",
+      "type": "f32",
+      "unit": "",
+      "offset": 200,
+      "record_class": "calibration"
+    },
+    {
+      "id": 49,
+      "name": "binaryCalibHu[4]",
+      "type": "f32",
+      "unit": "",
+      "offset": 204,
+      "record_class": "calibration"
+    },
+    {
+      "id": 50,
+      "name": "binaryCalibHu[5]",
+      "type": "f32",
+      "unit": "",
+      "offset": 208,
+      "record_class": "calibration"
+    },
+    {
+      "id": 51,
+      "name": "binaryCalibHu[6]",
+      "type": "f32",
+      "unit": "",
+      "offset": 212,
+      "record_class": "calibration"
+    },
+    {
+      "id": 52,
+      "name": "binaryCalibSizeMin",
+      "type": "f32",
+      "unit": "",
+      "offset": 216,
+      "record_class": "calibration"
+    },
+    {
+      "id": 53,
+      "name": "binaryCalibSizeMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 220,
+      "record_class": "calibration"
+    },
+    {
+      "id": 54,
+      "name": "flight.visionPosErrEnable",
+      "type": "u8",
+      "unit": "",
+      "offset": 224,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "FLIGHT_VISION_POS_ERR_ENABLE",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 55,
+      "name": "flight.systemMode",
+      "type": "u8",
+      "unit": "",
+      "offset": 225,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "FLIGHT_SYSTEM_MODE_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 56,
+      "name": "flight.baseThrottlePct",
+      "type": "f32",
+      "unit": "",
+      "offset": 228,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_BASE_THROTTLE_PCT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 57,
+      "name": "flight.throttleMinPct",
+      "type": "f32",
+      "unit": "",
+      "offset": 232,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_THROTTLE_PCT_MIN",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 58,
+      "name": "flight.throttleMaxPct",
+      "type": "f32",
+      "unit": "",
+      "offset": 236,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_THROTTLE_PCT_MAX",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 59,
+      "name": "flight.pitchRefRad",
+      "type": "f32",
+      "unit": "",
+      "offset": 240,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_PITCH_REF_RAD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 60,
+      "name": "flight.rollRefRad",
+      "type": "f32",
+      "unit": "",
+      "offset": 244,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_ROLL_REF_RAD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 61,
+      "name": "flight.pitchAngle.kp",
+      "type": "f32",
+      "unit": "",
+      "offset": 248,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_PITCH_ANGLE_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 62,
+      "name": "flight.pitchAngle.ki",
+      "type": "f32",
+      "unit": "",
+      "offset": 252,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_PITCH_ANGLE_KI",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 63,
+      "name": "flight.pitchAngle.kd",
+      "type": "f32",
+      "unit": "",
+      "offset": 256,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_PITCH_ANGLE_KD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 64,
+      "name": "flight.pitchAngle.integralMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 260,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_PITCH_ANGLE_INTEGRAL_MAX",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 65,
+      "name": "flight.pitchAngle.dlpfAlpha",
+      "type": "f32",
+      "unit": "",
+      "offset": 264,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_PITCH_ANGLE_DLPF_ALPHA",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 66,
+      "name": "flight.rollAngle.kp",
+      "type": "f32",
+      "unit": "",
+      "offset": 268,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_ROLL_ANGLE_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 67,
+      "name": "flight.rollAngle.ki",
+      "type": "f32",
+      "unit": "",
+      "offset": 272,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_ROLL_ANGLE_KI",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 68,
+      "name": "flight.rollAngle.kd",
+      "type": "f32",
+      "unit": "",
+      "offset": 276,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_ROLL_ANGLE_KD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 69,
+      "name": "flight.rollAngle.integralMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 280,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_ROLL_ANGLE_INTEGRAL_MAX",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 70,
+      "name": "flight.rollAngle.dlpfAlpha",
+      "type": "f32",
+      "unit": "",
+      "offset": 284,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_ROLL_ANGLE_DLPF_ALPHA",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 71,
+      "name": "flight.rateCmdLimitPitch",
+      "type": "f32",
+      "unit": "",
+      "offset": 288,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_RATE_CMD_LIMIT_PITCH",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 72,
+      "name": "flight.rateCmdLimitRoll",
+      "type": "f32",
+      "unit": "",
+      "offset": 292,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_RATE_CMD_LIMIT_ROLL",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 73,
+      "name": "flight.pitchRate.kp",
+      "type": "f32",
+      "unit": "",
+      "offset": 296,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_PITCH_RATE_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 74,
+      "name": "flight.pitchRate.ki",
+      "type": "f32",
+      "unit": "",
+      "offset": 300,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_PITCH_RATE_KI",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 75,
+      "name": "flight.pitchRate.kd",
+      "type": "f32",
+      "unit": "",
+      "offset": 304,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_PITCH_RATE_KD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 76,
+      "name": "flight.pitchRate.integralMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 308,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_PITCH_RATE_INTEGRAL_MAX",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 77,
+      "name": "flight.pitchRate.dlpfAlpha",
+      "type": "f32",
+      "unit": "",
+      "offset": 312,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_PITCH_RATE_DLPF_ALPHA",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 78,
+      "name": "flight.rollRate.kp",
+      "type": "f32",
+      "unit": "",
+      "offset": 316,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_ROLL_RATE_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 79,
+      "name": "flight.rollRate.ki",
+      "type": "f32",
+      "unit": "",
+      "offset": 320,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_ROLL_RATE_KI",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 80,
+      "name": "flight.rollRate.kd",
+      "type": "f32",
+      "unit": "",
+      "offset": 324,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_ROLL_RATE_KD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 81,
+      "name": "flight.rollRate.integralMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 328,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_ROLL_RATE_INTEGRAL_MAX",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 82,
+      "name": "flight.rollRate.dlpfAlpha",
+      "type": "f32",
+      "unit": "",
+      "offset": 332,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_ROLL_RATE_DLPF_ALPHA",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 83,
+      "name": "flight.yawRate.kp",
+      "type": "f32",
+      "unit": "",
+      "offset": 336,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_YAW_RATE_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 84,
+      "name": "flight.yawRate.ki",
+      "type": "f32",
+      "unit": "",
+      "offset": 340,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_YAW_RATE_KI",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 85,
+      "name": "flight.yawRate.kd",
+      "type": "f32",
+      "unit": "",
+      "offset": 344,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_YAW_RATE_KD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 86,
+      "name": "flight.yawRate.integralMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 348,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_YAW_RATE_INTEGRAL_MAX",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 87,
+      "name": "flight.yawRate.dlpfAlpha",
+      "type": "f32",
+      "unit": "",
+      "offset": 352,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_YAW_RATE_DLPF_ALPHA",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 88,
+      "name": "flight.yawRateRefRadS",
+      "type": "f32",
+      "unit": "",
+      "offset": 356,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_YAW_RATE_REF_RAD_S",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 89,
+      "name": "flight.pitchRateFF",
+      "type": "f32",
+      "unit": "",
+      "offset": 360,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_PITCH_RATE_FF",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 90,
+      "name": "flight.rollRateFF",
+      "type": "f32",
+      "unit": "",
+      "offset": 364,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_ROLL_RATE_FF",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 91,
+      "name": "flight.ctrlLimitPctPitch",
+      "type": "f32",
+      "unit": "",
+      "offset": 368,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_CTRL_LIMIT_PCT_PITCH",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 92,
+      "name": "flight.ctrlLimitPctRoll",
+      "type": "f32",
+      "unit": "",
+      "offset": 372,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_CTRL_LIMIT_PCT_ROLL",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 93,
+      "name": "flight.ctrlLimitPctYaw",
+      "type": "f32",
+      "unit": "",
+      "offset": 376,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_CTRL_LIMIT_PCT_YAW",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 94,
+      "name": "flight.gyroLpfAlpha",
+      "type": "f32",
+      "unit": "",
+      "offset": 380,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "GYRO_LPF_ALPHA",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 95,
+      "name": "flight.altTargetMm",
+      "type": "f32",
+      "unit": "",
+      "offset": 384,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "ALTITUDE_HOLD_TARGET_MM",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 96,
+      "name": "flight.altDistMinMm",
+      "type": "f32",
+      "unit": "",
+      "offset": 388,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "ALTITUDE_HOLD_DIST_MIN_MM",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 97,
+      "name": "flight.altDistMaxMm",
+      "type": "f32",
+      "unit": "",
+      "offset": 392,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "ALTITUDE_HOLD_DIST_MAX_MM",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 98,
+      "name": "flight.altTimeoutMs",
+      "type": "f32",
+      "unit": "",
+      "offset": 396,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "ALTITUDE_HOLD_TIMEOUT_MS",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 99,
+      "name": "flight.altVelLpfAlpha",
+      "type": "f32",
+      "unit": "",
+      "offset": 400,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "ALTITUDE_HOLD_VEL_LPF_ALPHA",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 100,
+      "name": "flight.altPos.kp",
+      "type": "f32",
+      "unit": "",
+      "offset": 404,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "ALTITUDE_HOLD_POS_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 101,
+      "name": "flight.altPos.ki",
+      "type": "f32",
+      "unit": "",
+      "offset": 408,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "ALTITUDE_HOLD_POS_KI",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 102,
+      "name": "flight.altPos.kd",
+      "type": "f32",
+      "unit": "",
+      "offset": 412,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "ALTITUDE_HOLD_POS_KD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 103,
+      "name": "flight.altPos.integralMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 416,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "ALTITUDE_HOLD_POS_INTEGRAL_MAX",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 104,
+      "name": "flight.altPos.dlpfAlpha",
+      "type": "f32",
+      "unit": "",
+      "offset": 420,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "ALTITUDE_HOLD_POS_DLPF_ALPHA",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 105,
+      "name": "flight.altVel.kp",
+      "type": "f32",
+      "unit": "",
+      "offset": 424,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "ALTITUDE_HOLD_VEL_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 106,
+      "name": "flight.altVel.ki",
+      "type": "f32",
+      "unit": "",
+      "offset": 428,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "ALTITUDE_HOLD_VEL_KI",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 107,
+      "name": "flight.altVel.kd",
+      "type": "f32",
+      "unit": "",
+      "offset": 432,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "ALTITUDE_HOLD_VEL_KD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 108,
+      "name": "flight.altVel.integralMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 436,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "ALTITUDE_HOLD_VEL_INTEGRAL_MAX",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 109,
+      "name": "flight.altVel.dlpfAlpha",
+      "type": "f32",
+      "unit": "",
+      "offset": 440,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "ALTITUDE_HOLD_VEL_DLPF_ALPHA",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 110,
+      "name": "flight.altVelFF",
+      "type": "f32",
+      "unit": "",
+      "offset": 444,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "ALTITUDE_HOLD_VEL_FF",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 111,
+      "name": "flight.altOffsetLimitPct",
+      "type": "f32",
+      "unit": "",
+      "offset": 448,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "ALTITUDE_HOLD_OFFSET_LIMIT_PCT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 112,
+      "name": "flight.altVelCmdLimit",
+      "type": "f32",
+      "unit": "",
+      "offset": 452,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "ALTITUDE_HOLD_VEL_CMD_LIMIT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 113,
+      "name": "flight.postureSafePitchMinRad",
+      "type": "f32",
+      "unit": "",
+      "offset": 456,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "POSTURE_SAFE_PITCH_MIN_RAD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 114,
+      "name": "flight.postureSafePitchMaxRad",
+      "type": "f32",
+      "unit": "",
+      "offset": 460,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "POSTURE_SAFE_PITCH_MAX_RAD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 115,
+      "name": "flight.postureSafeRollMinRad",
+      "type": "f32",
+      "unit": "",
+      "offset": 464,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "POSTURE_SAFE_ROLL_MIN_RAD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 116,
+      "name": "flight.postureSafeRollMaxRad",
+      "type": "f32",
+      "unit": "",
+      "offset": 468,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "POSTURE_SAFE_ROLL_MAX_RAD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 117,
+      "name": "flight.postureSafeGyroMaxRadS",
+      "type": "f32",
+      "unit": "",
+      "offset": 472,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "POSTURE_SAFE_GYRO_MAX_RAD_S",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 118,
+      "name": "flight.posX.kp",
+      "type": "f32",
+      "unit": "",
+      "offset": 476,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_X_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 119,
+      "name": "flight.posX.ki",
+      "type": "f32",
+      "unit": "",
+      "offset": 480,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_X_KI",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 120,
+      "name": "flight.posX.kd",
+      "type": "f32",
+      "unit": "",
+      "offset": 484,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_X_KD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 121,
+      "name": "flight.posX.integralMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 488,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_X_INTEGRAL_MAX",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 122,
+      "name": "flight.posX.dlpfAlpha",
+      "type": "f32",
+      "unit": "",
+      "offset": 492,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_X_DLPF_ALPHA",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 123,
+      "name": "flight.posY.kp",
+      "type": "f32",
+      "unit": "",
+      "offset": 496,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_Y_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 124,
+      "name": "flight.posY.ki",
+      "type": "f32",
+      "unit": "",
+      "offset": 500,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_Y_KI",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 125,
+      "name": "flight.posY.kd",
+      "type": "f32",
+      "unit": "",
+      "offset": 504,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_Y_KD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 126,
+      "name": "flight.posY.integralMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 508,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_Y_INTEGRAL_MAX",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 127,
+      "name": "flight.posY.dlpfAlpha",
+      "type": "f32",
+      "unit": "",
+      "offset": 512,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_Y_DLPF_ALPHA",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 128,
+      "name": "flight.posVelX.kp",
+      "type": "f32",
+      "unit": "",
+      "offset": 516,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_VX_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 129,
+      "name": "flight.posVelX.ki",
+      "type": "f32",
+      "unit": "",
+      "offset": 520,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_VX_KI",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 130,
+      "name": "flight.posVelX.kd",
+      "type": "f32",
+      "unit": "",
+      "offset": 524,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_VX_KD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 131,
+      "name": "flight.posVelX.integralMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 528,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_VX_INTEGRAL_MAX",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 132,
+      "name": "flight.posVelX.dlpfAlpha",
+      "type": "f32",
+      "unit": "",
+      "offset": 532,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_VX_DLPF_ALPHA",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 133,
+      "name": "flight.posVelY.kp",
+      "type": "f32",
+      "unit": "",
+      "offset": 536,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_VY_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 134,
+      "name": "flight.posVelY.ki",
+      "type": "f32",
+      "unit": "",
+      "offset": 540,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_VY_KI",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 135,
+      "name": "flight.posVelY.kd",
+      "type": "f32",
+      "unit": "",
+      "offset": 544,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_VY_KD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 136,
+      "name": "flight.posVelY.integralMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 548,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_VY_INTEGRAL_MAX",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 137,
+      "name": "flight.posVelY.dlpfAlpha",
+      "type": "f32",
+      "unit": "",
+      "offset": 552,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_VY_DLPF_ALPHA",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 138,
+      "name": "flight.posVelCmdLimit",
+      "type": "f32",
+      "unit": "",
+      "offset": 556,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_VEL_CMD_LIMIT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 139,
+      "name": "flight.posAngleLimitRad",
+      "type": "f32",
+      "unit": "",
+      "offset": 560,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_ANGLE_LIMIT_RAD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 140,
+      "name": "flight.posAttCompXGainPxPerRad",
+      "type": "f32",
+      "unit": "",
+      "offset": 564,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_ATT_COMP_X_GAIN_PX_PER_RAD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 141,
+      "name": "flight.posAttCompYGainPxPerRad",
+      "type": "f32",
+      "unit": "",
+      "offset": 568,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_POS_ATT_COMP_Y_GAIN_PX_PER_RAD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 142,
+      "name": "flight.yawAngle.kp",
+      "type": "f32",
+      "unit": "",
+      "offset": 572,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_YAW_ANGLE_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 143,
+      "name": "flight.yawAngle.ki",
+      "type": "f32",
+      "unit": "",
+      "offset": 576,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_YAW_ANGLE_KI",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 144,
+      "name": "flight.yawAngle.kd",
+      "type": "f32",
+      "unit": "",
+      "offset": 580,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_YAW_ANGLE_KD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 145,
+      "name": "flight.yawAngle.integralMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 584,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_YAW_ANGLE_INTEGRAL_MAX",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 146,
+      "name": "flight.yawAngle.dlpfAlpha",
+      "type": "f32",
+      "unit": "",
+      "offset": 588,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_YAW_ANGLE_DLPF_ALPHA",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 147,
+      "name": "flight.yawRateCmdLimit",
+      "type": "f32",
+      "unit": "",
+      "offset": 592,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "PID_FLIGHT_YAW_RATE_CMD_LIMIT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 148,
+      "name": "flight.motionVelFfVxToFwd",
+      "type": "f32",
+      "unit": "",
+      "offset": 596,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "FLIGHT_MOTION_VEL_FF_VX_TO_FWD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 149,
+      "name": "flight.motionVelFfVyToRight",
+      "type": "f32",
+      "unit": "",
+      "offset": 600,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "FLIGHT_MOTION_VEL_FF_VY_TO_RIGHT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 150,
+      "name": "flight.motionFfVxToPitch",
+      "type": "f32",
+      "unit": "",
+      "offset": 604,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "FLIGHT_MOTION_FF_VX_TO_PITCH",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 151,
+      "name": "flight.motionFfVyToRoll",
+      "type": "f32",
+      "unit": "",
+      "offset": 608,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "FLIGHT_MOTION_FF_VY_TO_ROLL",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 152,
+      "name": "flight.motionFfWzToYaw",
+      "type": "f32",
+      "unit": "",
+      "offset": 612,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "FLIGHT_MOTION_FF_WZ_TO_YAW",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 153,
+      "name": "flight.motionFfVxDiffLimitMps2",
+      "type": "f32",
+      "unit": "",
+      "offset": 616,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "FLIGHT_MOTION_FF_VX_DIFF_LIMIT_MPS2",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 154,
+      "name": "flight.motionFfVyDiffLimitMps2",
+      "type": "f32",
+      "unit": "",
+      "offset": 620,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "FLIGHT_MOTION_FF_VY_DIFF_LIMIT_MPS2",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 155,
+      "name": "flight.motionFfVxDiffLpfAlpha",
+      "type": "f32",
+      "unit": "",
+      "offset": 624,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "FLIGHT_MOTION_FF_VX_DIFF_LPF_ALPHA",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 156,
+      "name": "flight.motionFfVyDiffLpfAlpha",
+      "type": "f32",
+      "unit": "",
+      "offset": 628,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "FLIGHT_MOTION_FF_VY_DIFF_LPF_ALPHA",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 157,
+      "name": "flight.motionYawOrbitOffsetFwdM",
+      "type": "f32",
+      "unit": "",
+      "offset": 632,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "FLIGHT_MOTION_YAW_ORBIT_OFFSET_FWD_M",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 158,
+      "name": "flight.motionYawOrbitOffsetRightM",
+      "type": "f32",
+      "unit": "",
+      "offset": 636,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configFlightControlDefaults.h",
+        "macro": "FLIGHT_MOTION_YAW_ORBIT_OFFSET_RIGHT_M",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 159,
+      "name": "flight.altTofMaxSpeedMmS",
+      "type": "f32",
+      "unit": "",
+      "offset": 640,
+      "record_class": "parameter",
+      "source": {
+        "path": "core0_cyt4bb7/project/code/config/configAltitudeTof.h",
+        "macro": "ALT_TOF_MAX_SPEED_MM_S",
+        "literal_type": "f32"
+      }
+    }
+  ],
+  "schema_hash": "0xFC40993A"
+}

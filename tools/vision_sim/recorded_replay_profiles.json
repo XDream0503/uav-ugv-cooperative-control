@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 4,
+  "scope": "recorded-input replay results plus production integration status; no precision claim",
+  "fidelity": {
+    "binarycc": "recorded-input replay with a production-algorithm host mirror; host double differs from firmware float",
+    "legacyCanny": "recorded-input replay with OpenCV Canny approximation; not bit-exact",
+    "evidenceBoundary": "candidate counts are not recognition precision; hardware behaviour is not covered here"
+  },
+  "datasets": {
+    "chevronViolentManeuver": {
+      "identity": "captures/工作高度^灯板 模拟剧烈机动",
+      "frames": 522,
+      "width": 188,
+      "height": 120
+    },
+    "threeBeaconProxyNegative": {
+      "identity": "captures/3信标 1近2远 远处有窗户条形光 图像倒置",
+      "frames": 684,
+      "width": 188,
+      "height": 120
+    }
+  },
+  "chevron": {
+    "v27BaselineAtCommit": {
+      "commit": "ee6c63a7",
+      "low": 230,
+      "high": 255,
+      "areaMin": 15,
+      "areaMax": 9000,
+      "brightnessMin": 70,
+      "eccMax": 5.0,
+      "fillMin": 0.05,
+      "huMax": 32.0,
+      "orientationBrightMin": 240,
+      "orientationConfidenceMin": 0.15,
+      "orientationHoldFrames": 5,
+      "evidence": "219/522 candidate-present replay frames; 8/684 detections on the proxy-negative replay"
+    },
+    "v28RevertedProductionDefault": {
+      "low": 110,
+      "high": 255,
+      "areaMin": 40,
+      "areaMax": 9000,
+      "brightnessMin": 70,
+      "eccMax": 5.0,
+      "fillMin": 0.05,
+      "huMax": 28.0,
+      "orientationBrightMin": 240,
+      "orientationConfidenceMin": 0.15,
+      "orientationHoldFrames": 5,
+      "integration": "historically adopted by 533167aa; reverted from production by v29",
+      "evidence": "468/522 candidate-present replay frames; 0/684 detections on the proxy-negative replay"
+    },
+    "v29PreviousProductionDefault": {
+      "low": 230,
+      "high": 255,
+      "areaMin": 15,
+      "areaMax": 9000,
+      "brightnessMin": 70,
+      "eccMax": 5.0,
+      "fillMin": 0.05,
+      "huMax": 32.0,
+      "orientationBrightMin": 240,
+      "orientationConfidenceMin": 0.15,
+      "orientationHoldFrames": 5,
+      "integration": "previous production source; superseded by v30 orientation defaults",
+      "evidence": "parameter tuple matches the v27 historical baseline; current-source replay not rerun because raw captures are unavailable"
+    },
+    "v32ProductionDefault": {
+      "low": 230,
+      "high": 255,
+      "areaMin": 15,
+      "areaMax": 9000,
+      "brightnessMin": 70,
+      "eccMax": 5.0,
+      "fillMin": 0.05,
+      "huMax": 32.0,
+      "orientationBrightMin": 100,
+      "orientationConfidenceMin": 0.05,
+      "orientationHoldFrames": 5,
+      "integration": "v32 carries the v30 visual tuple; full v32 firmware validation pending",
+      "evidence": "candidate tuple matches v29; orientation thresholds were verified by user on hardware, recorded replay not rerun"
+    }
+  },
+  "beacon": {
+    "binaryProductionDefault": {
+      "low": 40,
+      "high": 255,
+      "areaMin": 1,
+      "areaMax": 5000,
+      "brightnessMin": 40,
+      "eccMax": 8.0,
+      "fillMin": 0.05,
+      "huMax": 60.0,
+      "huAreaMin": 4
+    },
+    "legacyProductionDefault": {
+      "low": 150,
+      "high": 200,
+      "areaMin": 1,
+      "areaMax": 5000,
+      "brightnessMin": 40,
+      "eccMax": 8.0,
+      "maxEndpoints": 20,
+      "nearCenterDedupeHistory": {
+        "radiusPx": 2.0,
+        "keep": "largest contour, then brightest, then original order",
+        "mode": "greedy non-transitive NMS; compact to original scan order",
+        "targets": ["Core1", "Core3"],
+        "integration": "historically adopted by 533167aa; reverted after board target-identity instability",
+        "evidence": "207 candidates removed; mean 3.350877 to 3.048246; zero-candidate frames unchanged at 1/684"
+      }
+    }
+  }
+}

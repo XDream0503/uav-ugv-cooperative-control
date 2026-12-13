@@ -1,0 +1,119 @@
+# IAR build outputs
+**/Debug/
+**/Debug_*/
+**/Release/
+**/Release_*/
+**/Exe/
+**/Obj/
+**/List/
+**/*.out
+**/*.hex
+**/*.bin
+**/*.sim
+**/*.map
+
+# IAR temporary directories
+**/iar/settings/
+**/iar/settings_m*/
+**/iar/project_config/settings/
+**/iar/program/nor_sdram_zf_dtcm/
+
+# IAR debug session files
+*.crun
+*.dbgdt
+*.xcl
+*.reggroups
+**/iar/**/*.ps1
+
+# SeekFree 无线下载器本机设备地址（每台机器不同，不入库）
+wirelessDapDownloaderAddress.txt
+
+# Editor and analysis caches
+/*/.vscode/
+**/.cache/
+**/.venv/
+**/compile_commands.json
+**/clangd_flags.rsp
+
+# Logs
+**/*.log
+**/iarbuild_stdout.txt
+**/iarbuild_stderr.txt
+
+# Python caches
+**/__pycache__/
+**/*.pyc
+**/.mypy_cache/
+**/.ruff_cache/
+
+# Tool outputs
+tools/**/out*/
+tools/**/report/
+tools/**/beacon_report/
+tools/vision_sim/native_binarycc/*.exe
+tools/vision_sim/native_binarycc/*.obj
+tools/vision_sim/native_canny/*.exe
+tools/vision_sim/native_canny/*.obj
+tools/vision_sim/native_beaconcc/*.exe
+tools/vision_sim/native_beaconcc/*.obj
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+
+# Claude Code local files
+.claude/worktrees/
+.claude/*.local.json
+/skills/
+
+# DeepSeek TUI local files
+.deepseek/
+
+# Reasonix / CodeGraph local files (会话状态 + 索引库;codegraph.db 可达数百 MB 远超 GitHub 上限)
+.reasonix/
+.codegraph/
+reasonix.toml
+
+# 其它 AI CLI 工具本地缓存
+.codex/
+.kunsdd/
+.qoder/
+
+# Environment-specific board credentials and endpoints
+coreT3_cyt4bb7/project/code/config/configWifiSpiLocal.h
+
+# Third-party packages restored by tools/bootstrap_deps.ps1
+/third_party/cache/
+core0_cyt4bb7/libraries/sdk/
+core1_cyt4bb7/libraries/sdk/
+core2_cyt4bb7/libraries/sdk/
+core3_cyt4bb7/libraries/sdk/
+core4_cyt4bb7/libraries/sdk/
+coreT3_cyt4bb7/libraries/sdk/
+core0_cyt4bb7/libraries/zf_device/zf_device_config.a
+core0_cyt4bb7/libraries/zf_device/zf_device_config.lib
+core1_cyt4bb7/libraries/zf_device/zf_device_config.a
+core1_cyt4bb7/libraries/zf_device/zf_device_config.lib
+core2_cyt4bb7/libraries/zf_device/zf_device_config.a
+core2_cyt4bb7/libraries/zf_device/zf_device_config.lib
+core3_cyt4bb7/libraries/zf_device/zf_device_config.a
+core3_cyt4bb7/libraries/zf_device/zf_device_config.lib
+core4_cyt4bb7/libraries/zf_device/zf_device_config.a
+core4_cyt4bb7/libraries/zf_device/zf_device_config.lib
+coreT3_cyt4bb7/libraries/zf_device/zf_device_config.a
+coreT3_cyt4bb7/libraries/zf_device/zf_device_config.lib
+
+# Image recorder outputs
+/captures/
+tools/vision_frame_recorder/captures/
+tools/vision_frame_recorder/snapshots/
+
+# Parameter synchronization local library and packaged binaries
+tools/param_sync/records/
+tools/param_sync/dist/
+tools/param_sync/build/
+tools/param_sync/*.spec.local
+
+# Local menu parameter photo archives
+/.menu/
+/.open-source-validation/

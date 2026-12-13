@@ -1,0 +1,15 @@
+# 用于 tools/vision_sim/native_canny/ 的主机端 (x86) 视觉算法仿真
+# 与 IAR/ARM 工程独立, 不引入 SDK / commonDef 之外的依赖
+Diagnostics:
+  UnusedIncludes: None
+
+CompileFlags:
+  Add:
+    - -xc
+    - -std=gnu11
+    - -D__clangd__
+    - -Wall
+    - -Wextra
+    - -Wno-unused-parameter
+    - -Wno-unused-function
+    - -Iinclude

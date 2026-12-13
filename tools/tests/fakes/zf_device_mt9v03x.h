@@ -1,0 +1,7 @@
+#ifndef _CROSS_CORE_STATUS_TEST_MT9V03X_H_
+#define _CROSS_CORE_STATUS_TEST_MT9V03X_H_
+
+#define MT9V03X_W (188u)
+#define MT9V03X_H (120u)
+
+#endif

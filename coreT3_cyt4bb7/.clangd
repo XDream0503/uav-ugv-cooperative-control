@@ -1,0 +1,123 @@
+Diagnostics:
+  UnusedIncludes: None
+
+# coreT3 .clangd 独立声明 -I / -D。
+# clangd fallback 模式下，相对 -I 的基准是源文件所在目录，不是 .clangd 所在目录。
+CompileFlags:
+  Remove:
+    - -DCY_CORE_CM7_0
+    - -DCY_CORE_CM7_1
+    - -include
+  Add:
+    - --target=arm-none-eabi
+    - -mcpu=cortex-m7
+    - -mthumb
+    - -mfpu=fpv5-d16
+    - -mfloat-abi=hard
+    - -fsigned-char
+    - -xc
+    - -std=gnu11
+    - -D__clangd__
+    - -Dtviibh4m
+    - -DCYT4BB7CEE
+    - -DCY_USE_PSVP=0
+    - -DCY_MCU_rev_b
+    - -DCPU_BOARD_REVB
+    - -D__ICACHE_PRESENT=1
+    - -D__DCACHE_PRESENT=1
+    - -DCY_CORE_CM7_0
+    - -Wno-builtin-macro-redefined
+
+---
+If:
+  PathMatch: .*project/user/.*
+CompileFlags:
+  Add:
+    - -I../../libraries/sdk/common/hdr
+    - -I../../libraries/sdk/common/hdr/cmsis/include
+    - -I../../libraries/sdk/common/hdr/cmsis/dsp
+    - -I../../libraries/sdk/common/src/drivers
+    - -I../../libraries/sdk/common/src/mw
+    - -I../../libraries/sdk/tviibh4m/hdr
+    - -I../../libraries/sdk/tviibh4m/hdr/ip
+    - -I../../libraries/sdk/tviibh4m/hdr/mcureg
+    - -I../../libraries/sdk/tviibh4m/src
+    - -I../../libraries/sdk/tviibh4m/src/interrupts
+    - -I../../libraries/sdk/tviibh4m/src/mw
+    - -I../../libraries/sdk/tviibh4m/src/drivers
+    - -I../../libraries/sdk/tviibh4m/src/system
+    - -I../../libraries/zf_common
+    - -I../../libraries/zf_driver
+    - -I../../libraries/zf_device
+    - -I../../libraries/zf_components
+    - -I../user
+    - -I../code
+    - -I../code/config
+    - -I../../../.vscode/clangd_compat
+    - -include
+    - ../../../.vscode/clangd_compat/iar_compat.h
+
+---
+If:
+  PathMatch: .*project/code/.*
+CompileFlags:
+  Add:
+    - -I../../../libraries/sdk/common/hdr
+    - -I../../../libraries/sdk/common/hdr/cmsis/include
+    - -I../../../libraries/sdk/common/hdr/cmsis/dsp
+    - -I../../../libraries/sdk/common/src/drivers
+    - -I../../../libraries/sdk/common/src/mw
+    - -I../../../libraries/sdk/tviibh4m/hdr
+    - -I../../../libraries/sdk/tviibh4m/hdr/ip
+    - -I../../../libraries/sdk/tviibh4m/hdr/mcureg
+    - -I../../../libraries/sdk/tviibh4m/src
+    - -I../../../libraries/sdk/tviibh4m/src/interrupts
+    - -I../../../libraries/sdk/tviibh4m/src/mw
+    - -I../../../libraries/sdk/tviibh4m/src/drivers
+    - -I../../../libraries/sdk/tviibh4m/src/system
+    - -I../../../libraries/zf_common
+    - -I../../../libraries/zf_driver
+    - -I../../../libraries/zf_device
+    - -I../../../libraries/zf_components
+    - -I../../user
+    - -I..
+    - -I../config
+    - -I../../../../.vscode/clangd_compat
+    - -include
+    - ../../../../.vscode/clangd_compat/iar_compat.h
+
+---
+If:
+  PathMatch: .*libraries/zf_(common|driver|device|components)/.*
+CompileFlags:
+  Add:
+    - -I../sdk/common/hdr
+    - -I../sdk/common/hdr/cmsis/include
+    - -I../sdk/common/hdr/cmsis/dsp
+    - -I../sdk/common/src/drivers
+    - -I../sdk/common/src/mw
+    - -I../sdk/tviibh4m/hdr
+    - -I../sdk/tviibh4m/hdr/ip
+    - -I../sdk/tviibh4m/hdr/mcureg
+    - -I../sdk/tviibh4m/src
+    - -I../sdk/tviibh4m/src/interrupts
+    - -I../sdk/tviibh4m/src/mw
+    - -I../sdk/tviibh4m/src/drivers
+    - -I../sdk/tviibh4m/src/system
+    - -I.
+    - -I../zf_common
+    - -I../zf_driver
+    - -I../zf_device
+    - -I../zf_components
+    - -I../../project/user
+    - -I../../project/code
+    - -I../../project/code/config
+    - -I../../../.vscode/clangd_compat
+    - -include
+    - ../../../.vscode/clangd_compat/iar_compat.h
+
+---
+If:
+  PathMatch: .*libraries/sdk/.*
+Diagnostics:
+  Suppress: "*"

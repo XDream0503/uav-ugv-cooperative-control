@@ -1,0 +1,531 @@
+{
+  "format_version": 1,
+  "core_id": 2,
+  "flash_version": 9,
+  "blob_bytes": 176,
+  "flash_magic": "0x4D324B30",
+  "crc_offset": 172,
+  "parameters": [
+    {
+      "id": 1,
+      "name": "speedFl.kp",
+      "type": "f32",
+      "unit": "",
+      "offset": 12,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_FL_SPEED_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 2,
+      "name": "speedFl.ki",
+      "type": "f32",
+      "unit": "",
+      "offset": 16,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_FL_SPEED_KI",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 3,
+      "name": "speedFl.kd",
+      "type": "f32",
+      "unit": "",
+      "offset": 20,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_FL_SPEED_KD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 4,
+      "name": "speedFr.kp",
+      "type": "f32",
+      "unit": "",
+      "offset": 24,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_FR_SPEED_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 5,
+      "name": "speedFr.ki",
+      "type": "f32",
+      "unit": "",
+      "offset": 28,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_FR_SPEED_KI",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 6,
+      "name": "speedFr.kd",
+      "type": "f32",
+      "unit": "",
+      "offset": 32,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_FR_SPEED_KD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 7,
+      "name": "speedBl.kp",
+      "type": "f32",
+      "unit": "",
+      "offset": 36,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_BL_SPEED_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 8,
+      "name": "speedBl.ki",
+      "type": "f32",
+      "unit": "",
+      "offset": 40,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_BL_SPEED_KI",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 9,
+      "name": "speedBl.kd",
+      "type": "f32",
+      "unit": "",
+      "offset": 44,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_BL_SPEED_KD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 10,
+      "name": "speedBr.kp",
+      "type": "f32",
+      "unit": "",
+      "offset": 48,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_BR_SPEED_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 11,
+      "name": "speedBr.ki",
+      "type": "f32",
+      "unit": "",
+      "offset": 52,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_BR_SPEED_KI",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 12,
+      "name": "speedBr.kd",
+      "type": "f32",
+      "unit": "",
+      "offset": 56,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_BR_SPEED_KD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 13,
+      "name": "speedIntegralMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 60,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_SPEED_PID_INTEGRAL_MAX",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 14,
+      "name": "currentFl.kp",
+      "type": "f32",
+      "unit": "",
+      "offset": 64,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_FL_CURRENT_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 15,
+      "name": "currentFl.ki",
+      "type": "f32",
+      "unit": "",
+      "offset": 68,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_FL_CURRENT_KI",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 16,
+      "name": "currentFl.kd",
+      "type": "f32",
+      "unit": "",
+      "offset": 72,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_FL_CURRENT_KD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 17,
+      "name": "currentFr.kp",
+      "type": "f32",
+      "unit": "",
+      "offset": 76,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_FR_CURRENT_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 18,
+      "name": "currentFr.ki",
+      "type": "f32",
+      "unit": "",
+      "offset": 80,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_FR_CURRENT_KI",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 19,
+      "name": "currentFr.kd",
+      "type": "f32",
+      "unit": "",
+      "offset": 84,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_FR_CURRENT_KD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 20,
+      "name": "currentBl.kp",
+      "type": "f32",
+      "unit": "",
+      "offset": 88,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_BL_CURRENT_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 21,
+      "name": "currentBl.ki",
+      "type": "f32",
+      "unit": "",
+      "offset": 92,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_BL_CURRENT_KI",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 22,
+      "name": "currentBl.kd",
+      "type": "f32",
+      "unit": "",
+      "offset": 96,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_BL_CURRENT_KD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 23,
+      "name": "currentBr.kp",
+      "type": "f32",
+      "unit": "",
+      "offset": 100,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_BR_CURRENT_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 24,
+      "name": "currentBr.ki",
+      "type": "f32",
+      "unit": "",
+      "offset": 104,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_BR_CURRENT_KI",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 25,
+      "name": "currentBr.kd",
+      "type": "f32",
+      "unit": "",
+      "offset": 108,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_BR_CURRENT_KD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 26,
+      "name": "currentIntegralMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 112,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "MOTOR_CONTROL_CURRENT_PID_INTEGRAL_MAX",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 27,
+      "name": "yawRate.kp",
+      "type": "f32",
+      "unit": "",
+      "offset": 116,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "CHASSIS_YAW_RATE_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 28,
+      "name": "yawRate.ki",
+      "type": "f32",
+      "unit": "",
+      "offset": 120,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "CHASSIS_YAW_RATE_KI",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 29,
+      "name": "yawRate.kd",
+      "type": "f32",
+      "unit": "",
+      "offset": 124,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "CHASSIS_YAW_RATE_KD",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 30,
+      "name": "yawRateIntegralMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 128,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "CHASSIS_YAW_RATE_INTEGRAL_MAX",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 31,
+      "name": "headingKp",
+      "type": "f32",
+      "unit": "",
+      "offset": 132,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "CHASSIS_HEADING_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 32,
+      "name": "headingRateLimit",
+      "type": "f32",
+      "unit": "",
+      "offset": 136,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "CHASSIS_HEADING_RATE_LIMIT_RADPS",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 33,
+      "name": "yawRateOutputLimit",
+      "type": "f32",
+      "unit": "",
+      "offset": 140,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisPidDefaults.h",
+        "macro": "CHASSIS_YAW_RATE_OUTPUT_LIMIT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 34,
+      "name": "loraVMaxMps",
+      "type": "f32",
+      "unit": "",
+      "offset": 144,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisRemote.h",
+        "macro": "LORA_V_MAX_MPS",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 35,
+      "name": "loraWzMaxRadps",
+      "type": "f32",
+      "unit": "",
+      "offset": 148,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisRemote.h",
+        "macro": "LORA_WZ_MAX_RADPS",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 36,
+      "name": "loraStickDeadzone",
+      "type": "f32",
+      "unit": "",
+      "offset": 152,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisRemote.h",
+        "macro": "LORA_STICK_DEADZONE",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 37,
+      "name": "navCorrectionKp",
+      "type": "f32",
+      "unit": "",
+      "offset": 156,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisRemote.h",
+        "macro": "NAV_CORRECTION_KP",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 38,
+      "name": "navCorrectionLimit",
+      "type": "f32",
+      "unit": "",
+      "offset": 160,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisRemote.h",
+        "macro": "NAV_CORRECTION_LIMIT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 39,
+      "name": "navErrorLimitPulses",
+      "type": "f32",
+      "unit": "",
+      "offset": 164,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/config/configChassisRemote.h",
+        "macro": "NAV_ERROR_LIMIT_PULSES",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 40,
+      "name": "lightStripBrightness",
+      "type": "f32",
+      "unit": "",
+      "offset": 168,
+      "record_class": "parameter",
+      "source": {
+        "path": "core2_cyt4bb7/project/code/app/lightStrip.h",
+        "macro": "LIGHT_STRIP_DEFAULT_BRIGHTNESS",
+        "literal_type": "f32"
+      }
+    }
+  ],
+  "schema_hash": "0xF80812BB"
+}

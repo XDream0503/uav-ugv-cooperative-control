@@ -1,0 +1,115 @@
+{
+  "format_version": 1,
+  "core_id": 4,
+  "flash_version": 2,
+  "blob_bytes": 38,
+  "flash_magic": "0x43345650",
+  "crc_offset": 34,
+  "parameters": [
+    {
+      "id": 1,
+      "name": "exposure",
+      "type": "u16",
+      "unit": "",
+      "offset": 12,
+      "record_class": "parameter",
+      "source": {
+        "path": "core4_cyt4bb7/project/code/config/configCore4VisionParams.h",
+        "macro": "CORE4_VISION_EXPOSURE_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 2,
+      "name": "hudPeriodMs",
+      "type": "u32",
+      "unit": "",
+      "offset": 14,
+      "record_class": "parameter",
+      "source": {
+        "path": "core4_cyt4bb7/project/code/config/configCore4VisionParams.h",
+        "macro": "CORE4_VISION_HUD_PERIOD_DEFAULT_MS",
+        "literal_type": "u32"
+      }
+    },
+    {
+      "id": 3,
+      "name": "previewPeriodMs",
+      "type": "u32",
+      "unit": "",
+      "offset": 18,
+      "record_class": "parameter",
+      "source": {
+        "path": "core4_cyt4bb7/project/code/config/configCore4VisionParams.h",
+        "macro": "CORE4_VISION_PREVIEW_PERIOD_DEFAULT_MS",
+        "literal_type": "u32"
+      }
+    },
+    {
+      "id": 4,
+      "name": "statsPeriodMs",
+      "type": "u32",
+      "unit": "",
+      "offset": 22,
+      "record_class": "parameter",
+      "source": {
+        "path": "core4_cyt4bb7/project/code/config/configCore4VisionParams.h",
+        "macro": "CORE4_VISION_STATS_PERIOD_DEFAULT_MS",
+        "literal_type": "u32"
+      }
+    },
+    {
+      "id": 5,
+      "name": "binaryLow",
+      "type": "u16",
+      "unit": "",
+      "offset": 26,
+      "record_class": "parameter",
+      "source": {
+        "path": "core4_cyt4bb7/project/code/config/configCore4VisionParams.h",
+        "macro": "CORE4_VISION_BINARY_LOW_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 6,
+      "name": "binaryHigh",
+      "type": "u16",
+      "unit": "",
+      "offset": 28,
+      "record_class": "parameter",
+      "source": {
+        "path": "core4_cyt4bb7/project/code/config/configCore4VisionParams.h",
+        "macro": "CORE4_VISION_BINARY_HIGH_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 7,
+      "name": "legacyCannyLow",
+      "type": "u16",
+      "unit": "",
+      "offset": 30,
+      "record_class": "parameter",
+      "source": {
+        "path": "core4_cyt4bb7/project/code/config/configCore4VisionParams.h",
+        "macro": "CORE4_VISION_LEGACY_CANNY_LOW_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 8,
+      "name": "legacyCannyHigh",
+      "type": "u16",
+      "unit": "",
+      "offset": 32,
+      "record_class": "parameter",
+      "source": {
+        "path": "core4_cyt4bb7/project/code/config/configCore4VisionParams.h",
+        "macro": "CORE4_VISION_LEGACY_CANNY_HIGH_DEFAULT",
+        "literal_type": "u16"
+      }
+    }
+  ],
+  "schema_hash": "0xE30FC075"
+}

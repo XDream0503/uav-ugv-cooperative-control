@@ -1,0 +1,1782 @@
+{
+  "format_version": 1,
+  "core_id": 1,
+  "flash_version": 48,
+  "blob_bytes": 340,
+  "flash_magic": "0x43314256",
+  "crc_offset": 336,
+  "parameters": [
+    {
+      "id": 1,
+      "name": "sharedConfigRevision",
+      "type": "u32",
+      "unit": "",
+      "offset": 12,
+      "record_class": "derived"
+    },
+    {
+      "id": 2,
+      "name": "sharedConfigHash",
+      "type": "u32",
+      "unit": "",
+      "offset": 16,
+      "record_class": "derived"
+    },
+    {
+      "id": 3,
+      "name": "beaconEccMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 20,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconDetect.h",
+        "macro": "VISION_BEACON_ECC_MAX_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 4,
+      "name": "trackMaxAssocDist",
+      "type": "f32",
+      "unit": "",
+      "offset": 24,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_MAX_ASSOC_DIST_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 5,
+      "name": "trackSizeRatioMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 28,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_SIZE_RATIO_MAX_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 6,
+      "name": "trackPositionAlpha",
+      "type": "f32",
+      "unit": "",
+      "offset": 32,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_POSITION_ALPHA_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 7,
+      "name": "trackSizeAlpha",
+      "type": "f32",
+      "unit": "",
+      "offset": 36,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_SIZE_ALPHA_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 8,
+      "name": "planningKpVx",
+      "type": "f32",
+      "unit": "",
+      "offset": 40,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_KP_VX_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 9,
+      "name": "planningKpVy",
+      "type": "f32",
+      "unit": "",
+      "offset": 44,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_KP_VY_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 10,
+      "name": "core3PlanningKpVx",
+      "type": "f32",
+      "unit": "",
+      "offset": 48,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "CORE3_PLANNING_KP_VX_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 11,
+      "name": "core3PlanningKpVy",
+      "type": "f32",
+      "unit": "",
+      "offset": 52,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "CORE3_PLANNING_KP_VY_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 12,
+      "name": "core3PlanningKpWz",
+      "type": "f32",
+      "unit": "",
+      "offset": 56,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "CORE3_PLANNING_KP_WZ_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 13,
+      "name": "planningVxMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 60,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_VX_MAX_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 14,
+      "name": "planningVyMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 64,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_VY_MAX_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 15,
+      "name": "planningWzMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 68,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_WZ_MAX_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 16,
+      "name": "planningDeadzoneEnterPx",
+      "type": "f32",
+      "unit": "",
+      "offset": 72,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_DEADZONE_ENTER_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 17,
+      "name": "planningDeadzoneExitPx",
+      "type": "f32",
+      "unit": "",
+      "offset": 76,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_DEADZONE_EXIT_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 18,
+      "name": "planningCore0PoseMinConfidence",
+      "type": "f32",
+      "unit": "",
+      "offset": 80,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_CORE0_POSE_MIN_CONF_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 19,
+      "name": "c1Core0PoseOffsetX",
+      "type": "f32",
+      "unit": "",
+      "offset": 84,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_CORE0_POSE_OFFSET_X_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 20,
+      "name": "c1Core0PoseOffsetY",
+      "type": "f32",
+      "unit": "",
+      "offset": 88,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_CORE0_POSE_OFFSET_Y_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 21,
+      "name": "planningCore0PoseHeadingOffsetRad",
+      "type": "f32",
+      "unit": "",
+      "offset": 92,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_CORE0_POSE_HEADING_OFFSET_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 22,
+      "name": "planningTdRvx",
+      "type": "f32",
+      "unit": "",
+      "offset": 96,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_TD_RVX_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 23,
+      "name": "planningTdRvy",
+      "type": "f32",
+      "unit": "",
+      "offset": 100,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_TD_RVY_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 24,
+      "name": "planningTdRwz",
+      "type": "f32",
+      "unit": "",
+      "offset": 104,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_TD_RWZ_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 25,
+      "name": "planningTdN",
+      "type": "f32",
+      "unit": "",
+      "offset": 108,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_TD_N_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 26,
+      "name": "trackAreaVelAlpha",
+      "type": "f32",
+      "unit": "",
+      "offset": 112,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_AREA_VEL_ALPHA_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 27,
+      "name": "trackAssocScoreMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 116,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_ASSOC_SCORE_MAX_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 28,
+      "name": "trackAssocAreaWeight",
+      "type": "f32",
+      "unit": "",
+      "offset": 120,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_ASSOC_AREA_WEIGHT_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 29,
+      "name": "trackAssocAreaVelWeight",
+      "type": "f32",
+      "unit": "",
+      "offset": 124,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_ASSOC_AREA_VEL_WEIGHT_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 30,
+      "name": "beaconFillMin",
+      "type": "f32",
+      "unit": "",
+      "offset": 128,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconDetect.h",
+        "macro": "VISION_BEACON_FILL_MIN_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 31,
+      "name": "beaconHuMax",
+      "type": "f32",
+      "unit": "",
+      "offset": 132,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconDetect.h",
+        "macro": "VISION_BEACON_HU_MAX_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 32,
+      "name": "planningVxMin",
+      "type": "f32",
+      "unit": "",
+      "offset": 136,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_VX_MIN_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 33,
+      "name": "planningVyMin",
+      "type": "f32",
+      "unit": "",
+      "offset": 140,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_VY_MIN_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 34,
+      "name": "planningWzMin",
+      "type": "f32",
+      "unit": "",
+      "offset": 144,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_WZ_MIN_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 35,
+      "name": "planningSearchWz",
+      "type": "f32",
+      "unit": "",
+      "offset": 148,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_SEARCH_WZ_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 36,
+      "name": "core3CenterX",
+      "type": "f32",
+      "unit": "",
+      "offset": 152,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE3_CALIBRATION_CENTER_X_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 37,
+      "name": "core3CenterY",
+      "type": "f32",
+      "unit": "",
+      "offset": 156,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE3_CALIBRATION_CENTER_Y_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 38,
+      "name": "core3Scale",
+      "type": "f32",
+      "unit": "",
+      "offset": 160,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE3_CALIBRATION_SCALE_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 39,
+      "name": "core3MountYawRad",
+      "type": "f32",
+      "unit": "",
+      "offset": 164,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE3_CALIBRATION_YAW_RAD_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 40,
+      "name": "core3Core0PoseOffsetX",
+      "type": "f32",
+      "unit": "",
+      "offset": 168,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE3_CORE0_POSE_OFFSET_X_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 41,
+      "name": "core3Core0PoseOffsetY",
+      "type": "f32",
+      "unit": "",
+      "offset": 172,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE3_CORE0_POSE_OFFSET_Y_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 42,
+      "name": "planningFirstBeaconForwardSpeed",
+      "type": "f32",
+      "unit": "",
+      "offset": 176,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_FIRST_BEACON_FORWARD_SPEED_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 43,
+      "name": "core4PlanningKpVx",
+      "type": "f32",
+      "unit": "",
+      "offset": 180,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE4_PLANNING_KP_VX_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 44,
+      "name": "core4PlanningKpVy",
+      "type": "f32",
+      "unit": "",
+      "offset": 184,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE4_PLANNING_KP_VY_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 45,
+      "name": "core4PlanningKpWz",
+      "type": "f32",
+      "unit": "",
+      "offset": 188,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE4_PLANNING_KP_WZ_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 46,
+      "name": "core4CenterX",
+      "type": "f32",
+      "unit": "",
+      "offset": 192,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE4_CALIBRATION_CENTER_X_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 47,
+      "name": "core4CenterY",
+      "type": "f32",
+      "unit": "",
+      "offset": 196,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE4_CALIBRATION_CENTER_Y_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 48,
+      "name": "core4Scale",
+      "type": "f32",
+      "unit": "",
+      "offset": 200,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE4_CALIBRATION_SCALE_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 49,
+      "name": "core4MountYawRad",
+      "type": "f32",
+      "unit": "",
+      "offset": 204,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE4_CALIBRATION_YAW_RAD_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 50,
+      "name": "core4Core0PoseOffsetX",
+      "type": "f32",
+      "unit": "",
+      "offset": 208,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE4_CORE0_POSE_OFFSET_X_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 51,
+      "name": "core4Core0PoseOffsetY",
+      "type": "f32",
+      "unit": "",
+      "offset": 212,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE4_CORE0_POSE_OFFSET_Y_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 52,
+      "name": "planningVxSlewPerS",
+      "type": "f32",
+      "unit": "",
+      "offset": 216,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_VX_SLEW_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 53,
+      "name": "planningVySlewPerS",
+      "type": "f32",
+      "unit": "",
+      "offset": 220,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_VY_SLEW_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 54,
+      "name": "planningWzSlewPerS",
+      "type": "f32",
+      "unit": "",
+      "offset": 224,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_WZ_SLEW_DEFAULT",
+        "literal_type": "f32"
+      }
+    },
+    {
+      "id": 55,
+      "name": "cannyLow",
+      "type": "u16",
+      "unit": "",
+      "offset": 228,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconDetect.h",
+        "macro": "VISION_CANNY_LOW_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 56,
+      "name": "cannyHigh",
+      "type": "u16",
+      "unit": "",
+      "offset": 230,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconDetect.h",
+        "macro": "VISION_CANNY_HIGH_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 57,
+      "name": "exposure",
+      "type": "u16",
+      "unit": "",
+      "offset": 232,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconDetect.h",
+        "macro": "VISION_EXPOSURE_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 58,
+      "name": "beaconSizeMin",
+      "type": "u16",
+      "unit": "",
+      "offset": 234,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconDetect.h",
+        "macro": "VISION_BEACON_SIZE_MIN_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 59,
+      "name": "beaconSizeMax",
+      "type": "u16",
+      "unit": "",
+      "offset": 236,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconDetect.h",
+        "macro": "VISION_BEACON_SIZE_MAX_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 60,
+      "name": "beaconMaxEndpoints",
+      "type": "u16",
+      "unit": "",
+      "offset": 238,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconDetect.h",
+        "macro": "VISION_BEACON_MAX_ENDPOINTS_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 61,
+      "name": "trackConfirmHits",
+      "type": "u16",
+      "unit": "",
+      "offset": 240,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_CONFIRM_HITS_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 62,
+      "name": "trackDropMisses",
+      "type": "u16",
+      "unit": "",
+      "offset": 242,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_DROP_MISSES_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 63,
+      "name": "trackCoastMisses",
+      "type": "u16",
+      "unit": "",
+      "offset": 244,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_COAST_MISSES_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 64,
+      "name": "planningEdgePredictionHoldMs",
+      "type": "u16",
+      "unit": "",
+      "offset": 246,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_EDGE_PREDICTION_HOLD_MS_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 65,
+      "name": "poseHoldMs",
+      "type": "u16",
+      "unit": "",
+      "offset": 248,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_CORE0_POSE_HOLD_MS_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 66,
+      "name": "planningPlanTimeoutMs",
+      "type": "u16",
+      "unit": "",
+      "offset": 250,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_PLAN_TIMEOUT_MS_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 67,
+      "name": "beaconHuAreaMin",
+      "type": "u16",
+      "unit": "",
+      "offset": 252,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconDetect.h",
+        "macro": "VISION_BEACON_HU_AREA_MIN_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 68,
+      "name": "legacyCannyLow",
+      "type": "u16",
+      "unit": "",
+      "offset": 254,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconDetect.h",
+        "macro": "VISION_LEGACY_CANNY_LOW_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 69,
+      "name": "legacyCannyHigh",
+      "type": "u16",
+      "unit": "",
+      "offset": 256,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconDetect.h",
+        "macro": "VISION_LEGACY_CANNY_HIGH_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 70,
+      "name": "planningSearchTimeoutMs",
+      "type": "u16",
+      "unit": "",
+      "offset": 258,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_SEARCH_TIMEOUT_MS_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 71,
+      "name": "core3ObservationTimeoutMs",
+      "type": "u16",
+      "unit": "",
+      "offset": 260,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE3_OBSERVATION_TIMEOUT_MS_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 72,
+      "name": "planningPostTakeoffDelayMs",
+      "type": "u16",
+      "unit": "",
+      "offset": 262,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_POST_TAKEOFF_DELAY_MS_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 73,
+      "name": "c1FreshGateMs",
+      "type": "u16",
+      "unit": "",
+      "offset": 264,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "C1_SOURCE_FRESH_GATE_MS_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 74,
+      "name": "c3FreshGateMs",
+      "type": "u16",
+      "unit": "",
+      "offset": 266,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "C3_SOURCE_FRESH_GATE_MS_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 75,
+      "name": "c4FreshGateMs",
+      "type": "u16",
+      "unit": "",
+      "offset": 268,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "C4_SOURCE_FRESH_GATE_MS_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 76,
+      "name": "c4ObservationTimeoutMs",
+      "type": "u16",
+      "unit": "",
+      "offset": 270,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE4_OBSERVATION_TIMEOUT_MS_DEFAULT",
+        "literal_type": "u16"
+      }
+    },
+    {
+      "id": 77,
+      "name": "beaconBrightnessMin",
+      "type": "u8",
+      "unit": "",
+      "offset": 272,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconDetect.h",
+        "macro": "VISION_BEACON_BRIGHTNESS_MIN_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 78,
+      "name": "c1EdgeBandLeft",
+      "type": "u8",
+      "unit": "",
+      "offset": 273,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_EDGE_BAND_C1_LEFT_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 79,
+      "name": "c1EdgeBandRight",
+      "type": "u8",
+      "unit": "",
+      "offset": 274,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_EDGE_BAND_C1_RIGHT_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 80,
+      "name": "c1EdgeBandTop",
+      "type": "u8",
+      "unit": "",
+      "offset": 275,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_EDGE_BAND_C1_TOP_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 81,
+      "name": "c1EdgeBandBottom",
+      "type": "u8",
+      "unit": "",
+      "offset": 276,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_EDGE_BAND_C1_BOTTOM_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 82,
+      "name": "observerEdgeBandLeft",
+      "type": "u8",
+      "unit": "",
+      "offset": 277,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_EDGE_BAND_C3_LEFT_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 83,
+      "name": "observerEdgeBandRight",
+      "type": "u8",
+      "unit": "",
+      "offset": 278,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_EDGE_BAND_C3_RIGHT_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 84,
+      "name": "observerEdgeBandTop",
+      "type": "u8",
+      "unit": "",
+      "offset": 279,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_EDGE_BAND_C3_TOP_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 85,
+      "name": "observerEdgeBandBottom",
+      "type": "u8",
+      "unit": "",
+      "offset": 280,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_EDGE_BAND_C3_BOTTOM_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 86,
+      "name": "planningDispatchEnable",
+      "type": "u8",
+      "unit": "",
+      "offset": 281,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_DISPATCH_ENABLE_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 87,
+      "name": "planningSearchEnable",
+      "type": "u8",
+      "unit": "",
+      "offset": 282,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_SEARCH_ENABLE_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 88,
+      "name": "planningTdVxEnable",
+      "type": "u8",
+      "unit": "",
+      "offset": 283,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_TD_VX_ENABLE_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 89,
+      "name": "planningTdVyEnable",
+      "type": "u8",
+      "unit": "",
+      "offset": 284,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_TD_VY_ENABLE_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 90,
+      "name": "planningTdWzEnable",
+      "type": "u8",
+      "unit": "",
+      "offset": 285,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_TD_WZ_ENABLE_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 91,
+      "name": "detectMode",
+      "type": "u8",
+      "unit": "",
+      "offset": 286,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconDetect.h",
+        "macro": "VISION_DETECT_MODE_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 92,
+      "name": "maxBeacons",
+      "type": "u8",
+      "unit": "",
+      "offset": 287,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "BEACON_MAX_BEACONS_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 93,
+      "name": "core3MirrorX",
+      "type": "u8",
+      "unit": "",
+      "offset": 288,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE3_CALIBRATION_MIRROR_X_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 94,
+      "name": "c1BorderEnterLeft",
+      "type": "u8",
+      "unit": "",
+      "offset": 289,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_BORDER_ENTER_LEFT_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 95,
+      "name": "c1BorderEnterRight",
+      "type": "u8",
+      "unit": "",
+      "offset": 290,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_BORDER_ENTER_RIGHT_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 96,
+      "name": "c1BorderEnterTop",
+      "type": "u8",
+      "unit": "",
+      "offset": 291,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_BORDER_ENTER_TOP_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 97,
+      "name": "c1BorderEnterBottom",
+      "type": "u8",
+      "unit": "",
+      "offset": 292,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_BORDER_ENTER_BOTTOM_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 98,
+      "name": "c1BorderExitLeft",
+      "type": "u8",
+      "unit": "",
+      "offset": 293,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_BORDER_EXIT_LEFT_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 99,
+      "name": "c1BorderExitRight",
+      "type": "u8",
+      "unit": "",
+      "offset": 294,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_BORDER_EXIT_RIGHT_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 100,
+      "name": "c1BorderExitTop",
+      "type": "u8",
+      "unit": "",
+      "offset": 295,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_BORDER_EXIT_TOP_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 101,
+      "name": "c1BorderExitBottom",
+      "type": "u8",
+      "unit": "",
+      "offset": 296,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_BORDER_EXIT_BOTTOM_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 102,
+      "name": "observerBorderEnterLeft",
+      "type": "u8",
+      "unit": "",
+      "offset": 297,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_CORE3_BORDER_ENTER_LEFT_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 103,
+      "name": "observerBorderEnterRight",
+      "type": "u8",
+      "unit": "",
+      "offset": 298,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_CORE3_BORDER_ENTER_RIGHT_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 104,
+      "name": "observerBorderEnterTop",
+      "type": "u8",
+      "unit": "",
+      "offset": 299,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_CORE3_BORDER_ENTER_TOP_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 105,
+      "name": "observerBorderEnterBottom",
+      "type": "u8",
+      "unit": "",
+      "offset": 300,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_CORE3_BORDER_ENTER_BOTTOM_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 106,
+      "name": "observerBorderExitLeft",
+      "type": "u8",
+      "unit": "",
+      "offset": 301,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_CORE3_BORDER_EXIT_LEFT_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 107,
+      "name": "observerBorderExitRight",
+      "type": "u8",
+      "unit": "",
+      "offset": 302,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_CORE3_BORDER_EXIT_RIGHT_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 108,
+      "name": "observerBorderExitTop",
+      "type": "u8",
+      "unit": "",
+      "offset": 303,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_CORE3_BORDER_EXIT_TOP_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 109,
+      "name": "observerBorderExitBottom",
+      "type": "u8",
+      "unit": "",
+      "offset": 304,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_CORE3_BORDER_EXIT_BOTTOM_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 110,
+      "name": "planningFirstBeaconForwardEnable",
+      "type": "u8",
+      "unit": "",
+      "offset": 305,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_FIRST_BEACON_FORWARD_ENABLE_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 111,
+      "name": "c4EdgeBandLeft",
+      "type": "u8",
+      "unit": "",
+      "offset": 306,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_EDGE_BAND_C4_LEFT_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 112,
+      "name": "c4EdgeBandRight",
+      "type": "u8",
+      "unit": "",
+      "offset": 307,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_EDGE_BAND_C4_RIGHT_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 113,
+      "name": "c4EdgeBandTop",
+      "type": "u8",
+      "unit": "",
+      "offset": 308,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_EDGE_BAND_C4_TOP_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 114,
+      "name": "c4EdgeBandBottom",
+      "type": "u8",
+      "unit": "",
+      "offset": 309,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_EDGE_BAND_C4_BOTTOM_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 115,
+      "name": "core4MirrorX",
+      "type": "u8",
+      "unit": "",
+      "offset": 310,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE4_CALIBRATION_MIRROR_X_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 116,
+      "name": "c4BorderEnterLeft",
+      "type": "u8",
+      "unit": "",
+      "offset": 311,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_CORE4_BORDER_ENTER_LEFT_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 117,
+      "name": "c4BorderEnterRight",
+      "type": "u8",
+      "unit": "",
+      "offset": 312,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_CORE4_BORDER_ENTER_RIGHT_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 118,
+      "name": "c4BorderEnterTop",
+      "type": "u8",
+      "unit": "",
+      "offset": 313,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_CORE4_BORDER_ENTER_TOP_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 119,
+      "name": "c4BorderEnterBottom",
+      "type": "u8",
+      "unit": "",
+      "offset": 314,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_CORE4_BORDER_ENTER_BOTTOM_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 120,
+      "name": "c4BorderExitLeft",
+      "type": "u8",
+      "unit": "",
+      "offset": 315,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_CORE4_BORDER_EXIT_LEFT_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 121,
+      "name": "c4BorderExitRight",
+      "type": "u8",
+      "unit": "",
+      "offset": 316,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_CORE4_BORDER_EXIT_RIGHT_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 122,
+      "name": "c4BorderExitTop",
+      "type": "u8",
+      "unit": "",
+      "offset": 317,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_CORE4_BORDER_EXIT_TOP_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 123,
+      "name": "c4BorderExitBottom",
+      "type": "u8",
+      "unit": "",
+      "offset": 318,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconTrack.h",
+        "macro": "VISION_TRACK_CORE4_BORDER_EXIT_BOTTOM_DEFAULT",
+        "literal_type": "u8"
+      }
+    },
+    {
+      "id": 124,
+      "name": "planningCore0PoseHeadingSign",
+      "type": "i8",
+      "unit": "",
+      "offset": 319,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_CORE0_POSE_HEADING_SIGN_DEFAULT",
+        "literal_type": "i8"
+      }
+    },
+    {
+      "id": 125,
+      "name": "planningVxSign",
+      "type": "i8",
+      "unit": "",
+      "offset": 320,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_VX_SIGN_DEFAULT",
+        "literal_type": "i8"
+      }
+    },
+    {
+      "id": 126,
+      "name": "planningVySign",
+      "type": "i8",
+      "unit": "",
+      "offset": 321,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_VY_SIGN_DEFAULT",
+        "literal_type": "i8"
+      }
+    },
+    {
+      "id": 127,
+      "name": "planningWzSign",
+      "type": "i8",
+      "unit": "",
+      "offset": 322,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconPlanning.h",
+        "macro": "PLANNING_WZ_SIGN_DEFAULT",
+        "literal_type": "i8"
+      }
+    },
+    {
+      "id": 128,
+      "name": "core3ErrorFwdSign",
+      "type": "i8",
+      "unit": "",
+      "offset": 323,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE3_CALIBRATION_FWD_SIGN_DEFAULT",
+        "literal_type": "i8"
+      }
+    },
+    {
+      "id": 129,
+      "name": "core3ErrorRightSign",
+      "type": "i8",
+      "unit": "",
+      "offset": 324,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE3_CALIBRATION_RIGHT_SIGN_DEFAULT",
+        "literal_type": "i8"
+      }
+    },
+    {
+      "id": 130,
+      "name": "core3PlanningVxSign",
+      "type": "i8",
+      "unit": "",
+      "offset": 325,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE3_PLANNING_VX_SIGN_DEFAULT",
+        "literal_type": "i8"
+      }
+    },
+    {
+      "id": 131,
+      "name": "core3PlanningVySign",
+      "type": "i8",
+      "unit": "",
+      "offset": 326,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE3_PLANNING_VY_SIGN_DEFAULT",
+        "literal_type": "i8"
+      }
+    },
+    {
+      "id": 132,
+      "name": "core3PlanningWzSign",
+      "type": "i8",
+      "unit": "",
+      "offset": 327,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE3_PLANNING_WZ_SIGN_DEFAULT",
+        "literal_type": "i8"
+      }
+    },
+    {
+      "id": 133,
+      "name": "core4ErrorFwdSign",
+      "type": "i8",
+      "unit": "",
+      "offset": 328,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE4_CALIBRATION_FWD_SIGN_DEFAULT",
+        "literal_type": "i8"
+      }
+    },
+    {
+      "id": 134,
+      "name": "core4ErrorRightSign",
+      "type": "i8",
+      "unit": "",
+      "offset": 329,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE4_CALIBRATION_RIGHT_SIGN_DEFAULT",
+        "literal_type": "i8"
+      }
+    },
+    {
+      "id": 135,
+      "name": "core4PlanningVxSign",
+      "type": "i8",
+      "unit": "",
+      "offset": 330,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE4_PLANNING_VX_SIGN_DEFAULT",
+        "literal_type": "i8"
+      }
+    },
+    {
+      "id": 136,
+      "name": "core4PlanningVySign",
+      "type": "i8",
+      "unit": "",
+      "offset": 331,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE4_PLANNING_VY_SIGN_DEFAULT",
+        "literal_type": "i8"
+      }
+    },
+    {
+      "id": 137,
+      "name": "core4PlanningWzSign",
+      "type": "i8",
+      "unit": "",
+      "offset": 332,
+      "record_class": "parameter",
+      "source": {
+        "path": "core1_cyt4bb7/project/code/config/configBeaconFusion.h",
+        "macro": "CORE4_PLANNING_WZ_SIGN_DEFAULT",
+        "literal_type": "i8"
+      }
+    }
+  ],
+  "schema_hash": "0x279206BF"
+}

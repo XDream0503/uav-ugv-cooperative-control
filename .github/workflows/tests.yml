@@ -1,0 +1,126 @@
+name: Tests
+
+on: [push, pull_request]
+
+jobs:
+  iar-project:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # 十二个工程的源码清单必须与实际文件一致；Infineon SDK 由逐飞发行包提供，不参与校验
+      - name: Check project file references
+        run: |
+          python3 - <<'PY'
+          import glob
+          import os
+          import xml.etree.ElementTree as ET
+
+          failed = False
+          for path in sorted(glob.glob("core*_cyt4bb7/project/iar/project_config/*.ewp")):
+              base = os.path.dirname(path)
+              root = ET.parse(path).getroot()
+              entries = [e.text for e in root.iter("name") if e.text and "$PROJ_DIR$" in e.text]
+              missing = []
+              for entry in entries:
+                  target = entry.replace("$PROJ_DIR$", os.path.abspath(base)).replace("\\", "/")
+                  if "libraries/sdk" in target:
+                      continue
+                  if not os.path.exists(target):
+                      missing.append(entry)
+              print(f"{path}: {len(entries)} entries, missing {len(missing)}")
+              for entry in missing:
+                  print("   missing:", entry)
+              failed = failed or bool(missing)
+          raise SystemExit(1 if failed else 0)
+          PY
+
+  host-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Flight sequence coordinator
+        run: |
+          gcc -std=c11 -Wall -Wextra -Werror \
+            -Icore0_cyt4bb7/project/code/flight -Icore0_cyt4bb7/project/code/comm \
+            -Icore0_cyt4bb7/project/code/config -Icore0_cyt4bb7/project/code/util \
+            -Icore0_cyt4bb7/project/code -Icore0_cyt4bb7/libraries/zf_common \
+            tools/tests/flight_sequence_coordinator_test.c \
+            core0_cyt4bb7/project/code/flight/flightSequenceCoordinator.c \
+            core0_cyt4bb7/project/code/flight/flightSequencePolicy.c \
+            -o /tmp/flight_sequence
+          /tmp/flight_sequence
+
+      - name: Flight sequence custom policy
+        run: |
+          gcc -std=c11 -Wall -Wextra -Werror \
+            -Icore0_cyt4bb7/project/code/flight -Icore0_cyt4bb7/project/code/comm \
+            -Icore0_cyt4bb7/project/code/config -Icore0_cyt4bb7/project/code/util \
+            -Icore0_cyt4bb7/project/code -Icore0_cyt4bb7/libraries/zf_common \
+            tools/tests/flight_sequence_custom_policy_test.c \
+            core0_cyt4bb7/project/code/flight/flightSequenceCoordinator.c \
+            -o /tmp/flight_sequence_custom
+          /tmp/flight_sequence_custom
+
+      - name: Beacon target continuity
+        run: |
+          gcc -std=c11 -Wall -Wextra -Werror -Wno-unknown-pragmas \
+            -Itools/tests/fakes -Icore1_cyt4bb7/project/code/planning \
+            -Icore1_cyt4bb7/project/code/vision -Icore1_cyt4bb7/project/code/comm \
+            -Icore1_cyt4bb7/project/code/app -Icore1_cyt4bb7/project/code/config \
+            -Icore1_cyt4bb7/project/code/util -Icore1_cyt4bb7/project/code \
+            tools/tests/beacon_target_continuity_test.c \
+            core1_cyt4bb7/project/code/planning/beaconTargetContinuity.c \
+            -lm -o /tmp/beacon_continuity
+          /tmp/beacon_continuity
+
+      - name: Continuity identity
+        run: |
+          gcc -std=c11 -Wall -Wextra -Werror -Wno-unknown-pragmas \
+            -Itools/tests/fakes -Icore1_cyt4bb7/project/code/planning \
+            -Icore1_cyt4bb7/project/code/vision -Icore1_cyt4bb7/project/code/comm \
+            -Icore1_cyt4bb7/project/code/app -Icore1_cyt4bb7/project/code/config \
+            -Icore1_cyt4bb7/project/code/util -Icore1_cyt4bb7/project/code \
+            tools/tests/core1_continuity_identity_test.c \
+            core1_cyt4bb7/project/code/app/core1ContinuityIdentity.c \
+            core1_cyt4bb7/project/code/planning/beaconTargetContinuity.c \
+            -lm -o /tmp/continuity_identity
+          /tmp/continuity_identity
+
+      - name: Pose observation and planning
+        run: |
+          gcc -std=c11 -Wall -Wextra -Werror -Wno-unknown-pragmas \
+            -Itools/tests/fakes -Icore1_cyt4bb7/project/code/planning \
+            -Icore1_cyt4bb7/project/code/vision -Icore1_cyt4bb7/project/code/comm \
+            -Icore1_cyt4bb7/project/code/app -Icore1_cyt4bb7/project/code/config \
+            -Icore1_cyt4bb7/project/code/util -Icore1_cyt4bb7/project/code \
+            tools/tests/core1_pose_observation_test.c \
+            core1_cyt4bb7/project/code/app/core1NavigationDecision.c \
+            core1_cyt4bb7/project/code/planning/beaconNavigator.c \
+            core1_cyt4bb7/project/code/planning/beaconTargetContinuity.c \
+            core1_cyt4bb7/project/code/util/trackingDifferentiator.c \
+            core1_cyt4bb7/project/code/util/schmitt.c \
+            -lm -o /tmp/pose_observation
+          /tmp/pose_observation
+
+      - name: Observer link protocol
+        run: |
+          gcc -std=c11 -Wall -Wextra -Werror -Wno-unknown-pragmas \
+            -Icore1_cyt4bb7/project/code/comm -Icore1_cyt4bb7/project/code/util \
+            tools/tests/observer_link_protocol_test.c \
+            core1_cyt4bb7/project/code/comm/observerLinkProtocol.c \
+            core1_cyt4bb7/project/code/util/crc32Ieee.c \
+            -o /tmp/observer_link
+          /tmp/observer_link
+
+      - name: Parameter slot store
+        run: |
+          gcc -std=c11 -Wall -Wextra -Werror \
+            -Itools/tests/fakes -Icore0_cyt4bb7/project/code/util \
+            -Icore1_cyt4bb7/project/code/comm \
+            tools/tests/param_slot_store_test.c \
+            core0_cyt4bb7/project/code/util/paramSlotStore.c \
+            core0_cyt4bb7/project/code/util/crc32Ieee.c \
+            -o /tmp/param_slot_store
+          /tmp/param_slot_store

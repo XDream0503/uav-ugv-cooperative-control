@@ -1,0 +1,10 @@
+# License summary
+
+Unless a file states otherwise:
+
+- Project-owned firmware and software source code is licensed under GPL-3.0-or-later. See `LICENSES/GPL-3.0-or-later.txt`.
+- Original documentation and media are licensed under CC-BY-SA-4.0. See `LICENSES/CC-BY-SA-4.0.txt`.
+- Third-party material remains under its upstream license and is listed in `THIRD_PARTY_NOTICES.md` and `third_party/dependencies.lock.json`.
+- Hardware source files, manufacturing files and their license are governed by the linked LCSC open-source hardware project page. Repository images are an index and preview only.
+
+Copyright 2025-2026 Harbin Engineering University Jihai Zhuifeng Team 1 contributors.

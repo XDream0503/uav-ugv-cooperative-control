@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 2,
+  "sourceBaseline": "ae1c191ee2576e1620fa1eb59b1e9cd2f30a12da",
+  "treeDigestAlgorithm": "sha256-tree-v1: UTF-8(relative-path + TAB + lowercase-file-sha256 + LF), paths sorted ordinal",
+  "components": [
+    {
+      "id": "seekfree-cyt4bb7-source",
+      "version": "3.10.1",
+      "upstream": "https://gitee.com/seekfree/CYT4BB7_Library.git",
+      "revision": "1c6032d86423de10df73554ffb07eab21eec0d55",
+      "license": "GPL-3.0-or-later",
+      "distribution": "bundled-modified-source",
+      "buildRequired": true,
+      "publicReleaseAllowed": true,
+      "notes": "99/99 audited SeekFree C/H files retain GPL-3.0-or-later notices; bootstrap never overwrites project-specific forks."
+    },
+    {
+      "id": "arm-cmsis-core",
+      "version": "macro-5.6_header-comment-V5.0.5",
+      "upstream": "https://github.com/ARM-software/CMSIS_5",
+      "license": "Apache-2.0",
+      "distribution": "inside-excluded-infineon-sdk",
+      "buildRequired": true,
+      "publicReleaseAllowed": true
+    },
+    {
+      "id": "arm-cmsis-dsp-iar",
+      "version": "1.7.0",
+      "upstream": "https://github.com/ARM-software/CMSIS_5",
+      "license": "Apache-2.0",
+      "distribution": "inside-excluded-infineon-sdk",
+      "buildRequired": true,
+      "configuredByEwpCount": 12,
+      "observedContributorCount": 0,
+      "artifacts": [
+        {"relativePath": "common/hdr/cmsis/dsp/iar_cortexM7lf_math.a", "size": 2351680, "sha256": "fcb69b49e85ac6623a28dd1650fcae2f7e73795c19263a1c795ee9a49a068301", "opaque": true}
+      ],
+      "publicReleaseAllowed": true
+    },
+    {
+      "id": "freertos-kernel",
+      "version": "10.4.6",
+      "upstream": "https://github.com/FreeRTOS/FreeRTOS-Kernel",
+      "license": "MIT",
+      "distribution": "inside-excluded-infineon-sdk-not-restored-separately",
+      "buildRequired": false,
+      "publicReleaseAllowed": true
+    },
+    {
+      "id": "infineon-crypto-server-iar",
+      "version": "tviibh4m-pr3.0-package-component",
+      "upstream": "https://softwaretools.infineon.com/assets/com.ifx.tb.tool.traveoiisampledriverlibrary",
+      "license": "LicenseRef-Infineon-EULA",
+      "distribution": "inside-excluded-infineon-sdk",
+      "buildRequired": true,
+      "configuredByEwpCount": 12,
+      "observedContributorCount": 0,
+      "artifacts": [
+        {"relativePath": "tviibh4m/src/drivers/crypto/libs/libcrypto_server_cm0plus_iar.a", "size": 122544, "sha256": "1673be1c69587da0dc53abc36bca4e4a6f356a7f633a4260053247c6a6e2abdd", "opaque": true}
+      ],
+      "publicReleaseAllowed": false
+    }
+  ],
+  "packages": [
+    {
+      "id": "infineon-traveo-t2g-sdl",
+      "version": "generator-1.6.0.481_database-TVII-BH4M-PR3.0",
+      "acquisition": "manual-license-acceptance",
+      "upstream": "https://softwaretools.infineon.com/assets/com.ifx.tb.tool.traveoiisampledriverlibrary",
+      "cacheSubdir": "infineon-sdk",
+      "treeSha256": "105988294d0b29836488b528c5c571cc9678763332eb4aab00c0b07a00f9a236",
+      "destinationMode": "tree",
+      "destinations": [
+        "core0_cyt4bb7/libraries/sdk",
+        "core1_cyt4bb7/libraries/sdk",
+        "core2_cyt4bb7/libraries/sdk",
+        "core3_cyt4bb7/libraries/sdk",
+        "core4_cyt4bb7/libraries/sdk",
+        "coreT3_cyt4bb7/libraries/sdk"
+      ],
+      "license": "LicenseRef-Infineon-EULA",
+      "licenseStatus": "missing-package-eula-and-redistribution-proof",
+      "redistributable": false,
+      "buildRequired": true,
+      "publicReleaseAllowed": false,
+      "notes": "Includes configured CMSIS-DSP and Infineon crypto server archives. FreeRTOS and crypto client archives are package contents but are not active build inputs."
+    },
+    {
+      "id": "seekfree-device-config-binaries",
+      "version": "CYT4BB-library-V3.10.1",
+      "acquisition": "manual-from-fixed-upstream-revision",
+      "upstream": "https://gitee.com/seekfree/CYT4BB7_Library.git",
+      "revision": "1c6032d86423de10df73554ffb07eab21eec0d55",
+      "cacheSubdir": "seekfree-device-config",
+      "treeSha256": "821212d469c26274b9d454b00fe29f54a6ecbee39f914df890633f27b9b0f0d9",
+      "destinationMode": "overlay",
+      "destinations": [
+        "core0_cyt4bb7/libraries/zf_device",
+        "core1_cyt4bb7/libraries/zf_device",
+        "core2_cyt4bb7/libraries/zf_device",
+        "core3_cyt4bb7/libraries/zf_device",
+        "core4_cyt4bb7/libraries/zf_device",
+        "coreT3_cyt4bb7/libraries/zf_device"
+      ],
+      "artifacts": [
+        {"relativePath": "zf_device_config.a", "size": 59498, "sha256": "fdef2c75490dd1fbd00042ed4eedb3f07fb18d8ac8a2627c43277f09dd10739d", "configuredByEwpCount": 10, "observedContributorCount": 7, "opaque": true},
+        {"relativePath": "zf_device_config.lib", "size": 46120, "sha256": "245bdb6ebc39556a68fb4a53edcbb42b26423a87d45f6ff691d7d839457af82", "configuredByEwpCount": 0, "observedContributorCount": 0, "opaque": true}
+      ],
+      "license": "GPL-3.0-or-later",
+      "licenseStatus": "corresponding-source-not-established-for-opaque-archive",
+      "redistributable": false,
+      "buildRequired": true,
+      "publicReleaseAllowed": false
+    },
+    {
+      "id": "st-vl53lmz-uld",
+      "version": "VL53LMZ_2.0.9",
+      "acquisition": "bundled-source",
+      "upstream": "https://www.st.com/en/embedded-software/stsw-img040.html",
+      "cacheSubdir": "st-vl53lmz-2.0.9",
+      "treeSha256": "8781e67324e9b5456a2c2a84a4057b0e99350154c586836e5773b0b53cf5be16",
+      "destinationMode": "tracked-verify",
+      "destinations": ["core0_cyt4bb7/project/code/sensor/tof"],
+      "artifacts": [
+        {"relativePath": "vl53lmz_api.c", "sha256": "4a3498d8c1e01bca32a26dd06131d4e5045c657e7c2012790aa8de833e9c2811"},
+        {"relativePath": "vl53lmz_api.h", "sha256": "efb4338a7c9be5a48d6a5d7178be02321b2e4a97f15dbc9a708fcaf6b29d5c69"},
+        {"relativePath": "vl53lmz_buffers.h", "sha256": "11e9a67366f304b62a75429d99a8e4eb03a37fb10145b9db1e172583e1383eb4"},
+        {"relativePath": "VL53LMZ_LICENSE.txt", "sha256": "bdc7b0f98db4846279336431024c49a01d578a2ea1d19ec68797bbe33e718d2d"}
+      ],
+      "license": "BSD-3-Clause",
+      "licenseStatus": "verified-by-package-fallback-notice",
+      "redistributable": true,
+      "buildRequired": true,
+      "publicReleaseAllowed": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+#ifndef CORET3_CONFIG_IMAGE_STREAM_H
+#define CORET3_CONFIG_IMAGE_STREAM_H
+
+#include <stdint.h>
+
+/* 默认匹配 active core0/core1 的 MT9V03X 几何。相机按 core0 已验证 50fps 采集。 */
+#define CORET3_IMAGE_STREAM_WIDTH        (188u)
+#define CORET3_IMAGE_STREAM_HEIGHT       (120u)
+#define CORET3_IMAGE_CAMERA_FPS          (50u)
+#define CORET3_IMAGE_NO_FRAME_PERIOD_MS  (100u)
+#define CORET3_IMAGE_STREAM_AUTO_EXP     (0u)
+#define CORET3_IMAGE_STREAM_EXP_TIME     (101u)
+#define CORET3_IMAGE_STREAM_GAIN         (32u)
+
+#if (CORET3_IMAGE_STREAM_WIDTH < 1u) || (CORET3_IMAGE_STREAM_WIDTH > 188u)
+#error "CORET3_IMAGE_STREAM_WIDTH must be in 1..188"
+#endif
+#if (CORET3_IMAGE_STREAM_HEIGHT < 1u) || (CORET3_IMAGE_STREAM_HEIGHT > 120u)
+#error "CORET3_IMAGE_STREAM_HEIGHT must be in 1..120"
+#endif
+#if ((CORET3_IMAGE_STREAM_WIDTH * CORET3_IMAGE_STREAM_HEIGHT) > 65535u)
+#error "CORET3 image size must fit MT9V03X driver limit"
+#endif
+#if (CORET3_IMAGE_CAMERA_FPS < 1u)
+#error "CORET3_IMAGE_CAMERA_FPS must be > 0"
+#endif
+#if (CORET3_IMAGE_NO_FRAME_PERIOD_MS < 1u)
+#error "CORET3_IMAGE_NO_FRAME_PERIOD_MS must be > 0"
+#endif
+
+#endif /* CORET3_CONFIG_IMAGE_STREAM_H */

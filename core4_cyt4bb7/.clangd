@@ -1,0 +1,299 @@
+Diagnostics:
+  UnusedIncludes: None
+
+# 本核 .clangd 独立声明 -I / -D。
+# 注意：clangd 在 fallback 模式下（无 compile_commands.json）对 -I / -include
+# 相对路径的基准是【源文件所在目录】，不是 .clangd 所在目录，也不是工作区根。
+# 本核源文件存在两种深度，回溯层数不同，故按源文件目录深度分块声明 -I：
+#   1) project/user/                                        → 回溯 2 级到核根（../..）
+#   2) project/code/{app,comm,config,vision,util}/ → 回溯 3 级到核根（../../..）
+# 单一相对路径集无法同时服务两种深度，必须分块（参照 core0 / core2 .clangd 的做法）。
+CompileFlags:
+  Remove:
+    - -DCY_CORE_CM7_0
+    - -DCY_CORE_CM7_1
+    - -include
+  Add:
+    - --target=arm-none-eabi
+    - -mcpu=cortex-m7
+    - -mthumb
+    - -mfpu=fpv5-d16
+    - -mfloat-abi=hard
+    - -fsigned-char
+    - -xc
+    - -std=gnu11
+    - -D__clangd__
+    - -Dtviibh4m
+    - -DCYT4BB7CEE
+    - -DCY_USE_PSVP=0
+    - -DCY_MCU_rev_b
+    - -DCPU_BOARD_REVB
+    - -D__ICACHE_PRESENT=1
+    - -D__DCACHE_PRESENT=1
+    - -DCY_CORE_CM7_0
+
+---
+# project/user/ 源文件：到核根 = ../.. ；到仓库根 = ../../..
+If:
+  PathMatch: .*project/user/.*
+CompileFlags:
+  Add:
+    - -I../../libraries/sdk/common/hdr
+    - -I../../libraries/sdk/common/hdr/cmsis/include
+    - -I../../libraries/sdk/common/hdr/cmsis/dsp
+    - -I../../libraries/sdk/common/src/drivers
+    - -I../../libraries/sdk/common/src/mw
+    - -I../../libraries/sdk/tviibh4m/hdr
+    - -I../../libraries/sdk/tviibh4m/hdr/ip
+    - -I../../libraries/sdk/tviibh4m/hdr/mcureg
+    - -I../../libraries/sdk/tviibh4m/src
+    - -I../../libraries/sdk/tviibh4m/src/interrupts
+    - -I../../libraries/sdk/tviibh4m/src/mw
+    - -I../../libraries/sdk/tviibh4m/src/drivers
+    - -I../../libraries/sdk/tviibh4m/src/system
+    - -I../../libraries/zf_common
+    - -I../../libraries/zf_driver
+    - -I../../libraries/zf_device
+    - -I../../libraries/zf_components
+    - -I../user
+    - -I../code
+    - -I../code/app
+    - -I../code/comm
+    - -I../code/config
+    - -I../code/vision
+    - -I../code/util
+    - -I../../../.vscode/clangd_compat
+    - -include
+    - ../../../.vscode/clangd_compat/iar_compat.h
+
+---
+# project/code/<子目录>/ 源文件：到核根 = ../../.. ；到仓库根 = ../../../..
+If:
+  PathMatch: .*project/code/.*
+CompileFlags:
+  Add:
+    - -I../../../libraries/sdk/common/hdr
+    - -I../../../libraries/sdk/common/hdr/cmsis/include
+    - -I../../../libraries/sdk/common/hdr/cmsis/dsp
+    - -I../../../libraries/sdk/common/src/drivers
+    - -I../../../libraries/sdk/common/src/mw
+    - -I../../../libraries/sdk/tviibh4m/hdr
+    - -I../../../libraries/sdk/tviibh4m/hdr/ip
+    - -I../../../libraries/sdk/tviibh4m/hdr/mcureg
+    - -I../../../libraries/sdk/tviibh4m/src
+    - -I../../../libraries/sdk/tviibh4m/src/interrupts
+    - -I../../../libraries/sdk/tviibh4m/src/mw
+    - -I../../../libraries/sdk/tviibh4m/src/drivers
+    - -I../../../libraries/sdk/tviibh4m/src/system
+    - -I../../../libraries/zf_common
+    - -I../../../libraries/zf_driver
+    - -I../../../libraries/zf_device
+    - -I../../../libraries/zf_components
+    - -I../../user
+    - -I..
+    - -I../app
+    - -I../comm
+    - -I../config
+    - -I../vision
+    - -I../util
+    - -I../../../../.vscode/clangd_compat
+    - -include
+    - ../../../../.vscode/clangd_compat/iar_compat.h
+
+---
+# libraries/zf_* 源文件：到核根 = ../.. ；到仓库根 = ../../..
+If:
+  PathMatch: .*libraries/zf_(common|driver|device|components)/.*
+CompileFlags:
+  Add:
+    - -I../sdk/common/hdr
+    - -I../sdk/common/hdr/cmsis/include
+    - -I../sdk/common/hdr/cmsis/dsp
+    - -I../sdk/common/src/drivers
+    - -I../sdk/common/src/mw
+    - -I../sdk/tviibh4m/hdr
+    - -I../sdk/tviibh4m/hdr/ip
+    - -I../sdk/tviibh4m/hdr/mcureg
+    - -I../sdk/tviibh4m/src
+    - -I../sdk/tviibh4m/src/interrupts
+    - -I../sdk/tviibh4m/src/mw
+    - -I../sdk/tviibh4m/src/drivers
+    - -I../sdk/tviibh4m/src/system
+    - -I.
+    - -I../zf_common
+    - -I../zf_driver
+    - -I../zf_device
+    - -I../zf_components
+    - -I../../project/user
+    - -I../../project/code
+    - -I../../project/code/app
+    - -I../../project/code/comm
+    - -I../../project/code/config
+    - -I../../project/code/vision
+    - -I../../project/code/util
+    - -I../../../.vscode/clangd_compat
+    - -include
+    - ../../../.vscode/clangd_compat/iar_compat.h
+
+---
+# tviibh4m/src/{system,interrupts}/ 源文件：到核根 = ../../../../..
+If:
+  PathMatch: .*libraries/sdk/tviibh4m/src/(system|interrupts)/.*
+CompileFlags:
+  Add:
+    - -I../../../common/hdr
+    - -I../../../common/hdr/cmsis/include
+    - -I../../../common/hdr/cmsis/dsp
+    - -I../../../common/src/drivers
+    - -I../../../common/src/mw
+    - -I../../hdr
+    - -I../../hdr/ip
+    - -I../../hdr/mcureg
+    - -I..
+    - -I../interrupts
+    - -I../mw
+    - -I../drivers
+    - -I../system
+    - -I../../../../zf_common
+    - -I../../../../zf_driver
+    - -I../../../../zf_device
+    - -I../../../../zf_components
+    - -I../../../../../project/user
+    - -I../../../../../project/code
+    - -I../../../../../project/code/app
+    - -I../../../../../project/code/comm
+    - -I../../../../../project/code/config
+    - -I../../../../../project/code/vision
+    - -I../../../../../project/code/util
+    - -I../../../../../../.vscode/clangd_compat
+    - -include
+    - ../../../../../../.vscode/clangd_compat/iar_compat.h
+
+---
+# tviibh4m/src/{drivers,mw}/<模块>/ 源文件：到核根 = ../../../../../..
+If:
+  PathMatch: .*libraries/sdk/tviibh4m/src/(drivers|mw)/[^/]+/.*
+CompileFlags:
+  Add:
+    - -I../../../../common/hdr
+    - -I../../../../common/hdr/cmsis/include
+    - -I../../../../common/hdr/cmsis/dsp
+    - -I../../../../common/src/drivers
+    - -I../../../../common/src/mw
+    - -I../../../hdr
+    - -I../../../hdr/ip
+    - -I../../../hdr/mcureg
+    - -I../..
+    - -I../../interrupts
+    - -I../../mw
+    - -I../../drivers
+    - -I../../system
+    - -I../../../../../zf_common
+    - -I../../../../../zf_driver
+    - -I../../../../../zf_device
+    - -I../../../../../zf_components
+    - -I../../../../../../project/user
+    - -I../../../../../../project/code
+    - -I../../../../../../project/code/app
+    - -I../../../../../../project/code/comm
+    - -I../../../../../../project/code/config
+    - -I../../../../../../project/code/vision
+    - -I../../../../../../project/code/util
+    - -I../../../../../../../.vscode/clangd_compat
+    - -include
+    - ../../../../../../../.vscode/clangd_compat/iar_compat.h
+
+---
+# common/src/startup/ 源文件：到核根 = ../../../../..
+If:
+  PathMatch: .*libraries/sdk/common/src/startup/.*
+CompileFlags:
+  Add:
+    - -I../../hdr
+    - -I../../hdr/cmsis/include
+    - -I../../hdr/cmsis/dsp
+    - -I..
+    - -I../drivers
+    - -I../mw
+    - -I.
+    - -I../../../tviibh4m/hdr
+    - -I../../../tviibh4m/hdr/ip
+    - -I../../../tviibh4m/hdr/mcureg
+    - -I../../../tviibh4m/src
+    - -I../../../tviibh4m/src/interrupts
+    - -I../../../tviibh4m/src/mw
+    - -I../../../tviibh4m/src/drivers
+    - -I../../../tviibh4m/src/system
+    - -I../../../../zf_common
+    - -I../../../../zf_driver
+    - -I../../../../zf_device
+    - -I../../../../zf_components
+    - -I../../../../../project/user
+    - -I../../../../../project/code
+    - -I../../../../../project/code/app
+    - -I../../../../../project/code/comm
+    - -I../../../../../project/code/config
+    - -I../../../../../project/code/vision
+    - -I../../../../../project/code/util
+    - -I../../../../../../.vscode/clangd_compat
+    - -include
+    - ../../../../../../.vscode/clangd_compat/iar_compat.h
+
+---
+# common/src/{drivers,mw}/<模块>/ 源文件：到核根 = ../../../../../..
+If:
+  PathMatch: .*libraries/sdk/common/src/(drivers|mw)/[^/]+/.*
+CompileFlags:
+  Add:
+    - -I../../../hdr
+    - -I../../../hdr/cmsis/include
+    - -I../../../hdr/cmsis/dsp
+    - -I../..
+    - -I../../drivers
+    - -I../../mw
+    - -I../../startup
+    - -I../../../../tviibh4m/hdr
+    - -I../../../../tviibh4m/hdr/ip
+    - -I../../../../tviibh4m/hdr/mcureg
+    - -I../../../../tviibh4m/src
+    - -I../../../../tviibh4m/src/interrupts
+    - -I../../../../tviibh4m/src/mw
+    - -I../../../../tviibh4m/src/drivers
+    - -I../../../../tviibh4m/src/system
+    - -I../../../../../zf_common
+    - -I../../../../../zf_driver
+    - -I../../../../../zf_device
+    - -I../../../../../zf_components
+    - -I../../../../../../project/user
+    - -I../../../../../../project/code
+    - -I../../../../../../project/code/app
+    - -I../../../../../../project/code/comm
+    - -I../../../../../../project/code/config
+    - -I../../../../../../project/code/vision
+    - -I../../../../../../project/code/util
+    - -I../../../../../../../.vscode/clangd_compat
+    - -include
+    - ../../../../../../../.vscode/clangd_compat/iar_compat.h
+
+---
+If:
+  PathMatch: .*(cm7_1|CM7_1|project/code/vision/.*|project/code/app/(core1Loop|core4\w*)\.[ch]|project/code/comm/(core4LinkProxy|core4LinkSemantic|core4KvmCore4)\.[ch]|project/code/config/core4\w*\.[ch]).*
+CompileFlags:
+  Remove:
+    - -DCY_CORE_CM7_0
+  Add:
+    - -DCY_CORE_CM7_1
+
+# 屏蔽不在用户主动编辑范围内的路径 (SDK / 第三方库 / clangd 兼容层)
+# 以免这些文件被被动打开后在「问题」面板产生干扰性报错
+---
+If:
+  PathMatch:
+    - .*/\.vscode/clangd_compat/.*
+    - .*/libraries/sdk/.*
+    - .*/libraries/zf_common/.*
+    - .*/libraries/zf_driver/.*
+    - .*/libraries/zf_device/.*
+    - .*/libraries/zf_components/.*
+Diagnostics:
+  Suppress: "*"
